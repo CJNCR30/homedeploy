@@ -1,0 +1,49 @@
+name: Deploy site (index.html, footer.html, and all assets) to Public Repo
+
+on:
+  push:
+    branches:
+      - main  # triggers deployment on main branch push
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+
+    steps:
+      # 1️⃣ Checkout private repository
+      - name: Checkout private repository
+        uses: actions/checkout@v4
+
+      # 2️⃣ Configure Git identity for deployment
+      - name: Configure Git identity
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+      # 3️⃣ Push site files to public repo (gh-pages branch)
+      - name: Deploy site to public repo
+        env:
+          GH_PAT: ${{ secrets.PUBLIC_REPO_PAT }}     # your Personal Access Token
+          PUBLIC_REPO: ${{ secrets.PUBLIC_REPO }}   # e.g. yourusername/site-deploy
+        run: |
+          # Define deploy folder
+          DEPLOY_DIR=/tmp/deploy
+
+          # Clean temp folder
+          rm -rf $DEPLOY_DIR || true
+
+          # Clone the public repo (or init if empty)
+          git clone --depth 1 https://${GH_PAT}@github.com/${PUBLIC_REPO}.git $DEPLOY_DIR || \
+            (mkdir -p $DEPLOY_DIR && cd $DEPLOY_DIR && git init && git remote add origin https://${GH_PAT}@github.com/${PUBLIC_REPO}.git)
+
+          cd $DEPLOY_DIR
+          git checkout -B gh-pages
+          git rm -rf . || true
+
+          # Copy your website folder (htdocs/homepage)
+          cp -R $GITHUB_WORKSPACE/* $DEPLOY_DIR/
+
+          # Commit and push changes
+          git add -A
+          git commit -m "Deploy site update from private repo $GITHUB_SHA" || echo "No changes to commit"
+          git push --force origin gh-pages

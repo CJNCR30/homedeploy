@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+
+    <head>
+        <meta charset="utf-8">
+        <title>NCRsync</title>
+        <meta content="width=device-width, initial-scale=1.0" name="viewport">
+        <meta content="" name="keywords">
+        <meta content="" name="description">
+
+        <!-- Google Web Fonts -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Raleway:wght@600;800&display=swap" rel="stylesheet"> 
+
+        <!-- Icon Font Stylesheet -->
+        <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.15.4/css/all.css"/>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+
+        <!-- Libraries Stylesheet -->
+        <link href="lib/lightbox/css/lightbox.min.css" rel="stylesheet">
+        <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+
+
+        <!-- Customized Bootstrap Stylesheet -->
+        <link href="css/bootstrap.min.css" rel="stylesheet">
+
+        <!-- Template Stylesheet -->
+        <!-- <link href="css/homepage.css" rel="stylesheet"> -->
+
+        <style>
+          /* ===== FOOTER SECTION ===== */
+.footer-section {
+  background: #f4f4f4; /* light neutral background */
+  color: #000;
+  padding: 50px 20px;
+  font-family: "Roboto", Helvetica, sans-serif;
+}
+
+/* Main container for footer columns */
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  max-width: 1200px;  /* keeps footer centered and prevents stretching */
+  margin: 0 auto;
+  gap: 40px; /* spacing between columns */
+}
+
+/* Each column in the footer */
+.footer-column {
+  flex: 1 1 250px; /* equal-width columns that wrap properly */
+  min-width: 200px;
+}
+
+/* Headings inside footer */
+.footer-column h3,
+.footer-column h4 {
+  font-size: 1.1rem;
+  margin-bottom: 15px;
+  font-weight: 700;
+  color: #000;
+  text-transform: uppercase;
+}
+
+/* Paragraphs and text */
+.footer-column p {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: #333;
+  margin-bottom: 15px;
+}
+
+/* Lists (like Government Links or About Gov PH) */
+.footer-column ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-column ul li {
+  margin: 6px 0;
+}
+
+.footer-column ul li a {
+  color: #333;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer-column ul li a:hover {
+  color: #0056b3; /* subtle hover color */
+}
+
+/* Contact section specific styling */
+.footer-column strong {
+  display: block;
+  margin-top: 10px;
+  color: #000;
+}
+
+/* Government logo (if you include one) */
+.footer-column img {
+  width: 120px;
+  height: auto;
+  margin-top: 15px;
+}
+
+/* Footer bottom (copyright, etc.) */
+.footer-bottom {
+  text-align: center;
+  margin-top: 30px;
+  border-top: 1px solid #ccc;
+  padding-top: 15px;
+  font-size: 0.9rem;
+  color: #555;
+}
+
+/* Social icons (optional) */
+.social-icons a {
+  color: #000;
+  margin-right: 10px;
+  font-size: 18px;
+  transition: color 0.3s;
+}
+
+.social-icons a:hover {
+  color: #0056b3;
+}
+
+/* Responsive layout */
+@media (max-width: 900px) {
+  .footer-container {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .footer-column {
+    min-width: 100%;
+  }
+}
+
+.contact-scroll p, strong
+{
+    color: #000;
+}
+/* Footer link hover effect */
+.footer-item a:hover,
+.footer-item .btn-link:hover {
+  color: #0056b3 !important;  /* deep blue hover color */
+  text-decoration: underline; /* optional: add underline */
+  transition: color 0.3s ease;
+}
+
+        </style>
+    </head>
+
+    <body  >
+    
+
+
+              <!-- Footer Start -->
+        <div class="container-fluid  text-white-50 footer pt-0 mt-5">
+            <div class="container py-5">
+              
+                <div class="row g-5">
+                    <div class="col-lg-3 col-md-6">
+                        <div class="footer-item">
+                            <h4 class="text-dark mb-3"> <strong>REPUBLIC OF THE PHILIPPINES</strong></h4>
+                            <h6 class="text-dark mb-3">All content is in the public domain unless otherwise stated</h6>
+                            <img src="img/seal.png" alt="Footer description" class="img-fluid mb-4" width ="200" height="200">
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <div class="d-flex flex-column text-start footer-item">
+                            <h4 class="text-dark mb-3"><strong>ABOUT GOV PH</strong></h4>
+                            <h6 class="text-dark mb-3">Learn more about the Philippine government, its structure, how government works and the people behind it.</h6>
+                            <a class="btn-link text-dark" href="https://www.gov.ph/" target="blank">GOV.PH</a>
+                            <a class="btn-link text-dark" href="https://data.gov.ph/index/home" target="blank">Open Data Portal</a>
+                            <a class="btn-link text-dark" href="https://www.officialgazette.gov.ph/" target="blank">Official Gazette</a>
+                           
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <div class="d-flex flex-column text-start footer-item">
+                            <h4 class="text-dark mb-3"><strong>Government Links</strong></h4>
+                            <a class="btn-link text-dark" href="https://op-proper.gov.ph/" target="blank">Office of the President</a>
+                            <a class="btn-link text-dark" href="https://www.ovp.gov.ph/" target="blank">Office of the Vice President</a>
+                            <a class="btn-link text-dark" href="https://web.senate.gov.ph/" target="blank">Senate of the Philippines</a>
+                            <a class="btn-link text-dark" href="https://www.congress.gov.ph/" target="blank">House of Representatives</a>
+                            <a class="btn-link text-dark" href="https://sc.judiciary.gov.ph/" target="blank">Supreme Court</a>
+                            <a class="btn-link text-dark" href="https://ca.judiciary.gov.ph/" target="blank">Court of Appeals</a>
+                            <a class="btn-link text-dark" href="https://sb.judiciary.gov.ph/" target="blank">Sandiganbayan</a>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6 contact-us">
+                      <h4 class="text-dark mb-3"><strong>Contact Us</strong></h4>
+
+                      <div class="contact-scroll" style="max-height: 250px; overflow-y: auto; padding-right: 5px;">
+
+                        <p><strong>Maria Lourdes L. Agustin, CESO III</strong><br>
+                          Regional Director<br>
+                          Local: 8601</p>
+
+                        <p><strong>Atty. Ana Lyn R. Baltazar-Cortez, CESO IV</strong><br>
+                          Assistant Regional Director<br>
+                          Local Governance Regional Resource Manager<br>
+                          Local: 8602</p>
+
+                        <p><strong>Luigi D.C. Pilarta</strong><br>
+                          Local Government Capability Development Division (LGCDD)<br>
+                          Acting Division Chief<br>
+                          Local: 8604<br>
+                          Direct Line: 8782-0334</p>
+
+                        <p><strong>Ana Jury H. Castillo, RN, EnP</strong><br>
+                          Local Government Monitoring and Evaluation Division (LGMED)<br>
+                          Chief<br>
+                          Local: 8605</p>
+
+                        <p><strong>Edgar A. Pacaño Jr.</strong><br>
+                          Finance and Administrative Division (FAD)<br>
+                          Acting Division Chief<br>
+                          Local: 8603</p>
+
+                        <p><strong>Jonathan Albert N. Timbol III, LPT, MMPA</strong><br>
+                          Personnel Section<br>
+                          Acting Section Chief, FAD – Personnel<br>
+                          Local: 8609</p>
+                      </div>
+
+                      <div class="mt-3">
+                        <a class="btn btn-outline-secondary me-2 btn-md-square rounded-circle" href="#"><i class="fab fa-twitter"></i></a>
+                        <a class="btn btn-outline-secondary me-2 btn-md-square rounded-circle" href="#"><i class="fab fa-facebook-f"></i></a>
+                      </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+        <!-- Footer End -->
+
+        
+    <!-- JavaScript Libraries -->
+     
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.4/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/easing/easing.min.js"></script>
+    <script src="lib/waypoints/waypoints.min.js"></script>
+    <script src="lib/lightbox/js/lightbox.min.js"></script>
+    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+  <script src="https://use.fontawesome.com/6c5fb23c6b.js"></script>
+
+    
+
+    <!-- Template Javascript -->
+    <script src="js/main.js"></script>
+    <script>
+    document.addEventListener('contextmenu', function(e) {
+        e.preventDefault();
+    });
+    
+    document.addEventListener('keydown', function(e) {
+        if (e.keyCode == 123 || (e.ctrlKey && e.shiftKey && e.keyCode == 73)) { // F12 or Ctrl+Shift+I
+            e.preventDefault();
+            return false;
+        }
+    });
+    </script>
+    <script>
+const track = document.querySelector('.news-track');
+const slides = document.querySelectorAll('.news-card');
+const nextBtn = document.querySelector('.next');
+const prevBtn = document.querySelector('.prev');
+
+let index = 0;
+const total = slides.length;
+
+// Move slides
+function showSlide(i) {
+  track.style.transform = `translateX(-${i * 100}%)`;
+}
+
+// Buttons
+nextBtn.addEventListener('click', () => {
+  index = (index + 1) % total;
+  showSlide(index);
+});
+
+prevBtn.addEventListener('click', () => {
+  index = (index - 1 + total) % total;
+  showSlide(index);
+});
+
+// Auto-slide every 7 seconds
+setInterval(() => {
+  index = (index + 1) % total;
+  showSlide(index);
+}, 7000);
+</script>
+
+
+<script>
+document.querySelectorAll('.nav-item a').forEach(link => {
+  link.addEventListener('shown.bs.tab', function (event) {
+    const targetId = event.target.getAttribute('href'); // e.g. #tab-3
+    const targetSection = document.querySelector(targetId);
+    if (targetSection) {
+      targetSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  });
+});
+</script>
+
+
+    </body>
+
+</html>

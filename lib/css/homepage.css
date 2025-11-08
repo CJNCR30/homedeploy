@@ -1,0 +1,301 @@
+/*** Card Start ***/
+/* Icon styling */
+.fruite .tab-class .nav-item a i {
+    font-size: 40px;
+    margin-bottom: 15px;
+    color: #fff;
+}
+
+/* Text inside cards */
+.fruite .tab-class .nav-item a span {
+    font-weight: 600;
+    font-size: 18px;
+    color: #fff !important;
+}
+
+/* Responsive: 2 per row on tablets, 1 per row on phones */
+/* Grid layout for the cards */
+.fruite .tab-class {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* 4 per row */
+  gap: 20px; /* space between cards */
+}
+
+/* Each card button styling */
+.fruite .tab-class .nav-item a {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  text-decoration: none;
+  background: #5bc0de;
+  color: #fff;
+  border-radius: 20px;
+  padding: 30px 20px;
+  transition: all 0.4s ease;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+  height: 220px; /* same height for all cards */
+  width: 100%; /* full width of grid cell */
+}
+
+/* Hover and active effects */
+.fruite .tab-class .nav-item a:hover {
+  background: #31b0d5;
+  transform: translateY(-5px);
+}
+
+.fruite .tab-class .nav-item a.active {
+  background: #31b0d5 !important;
+  transform: scale(1.05);
+}
+
+/* Responsive: adjust columns on smaller screens */
+@media (max-width: 992px) {
+  .fruite .tab-class {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 576px) {
+  .fruite .tab-class {
+    grid-template-columns: 1fr;
+  }
+}
+
+/*** Card End ***/
+
+/*** About US Start ***/
+
+  .container1 {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 2rem;
+  width: 100%;
+  max-width: 1200px; /* keeps it inside Bootstrap container */
+  margin: 0 auto;
+  padding: 20px;
+  box-sizing: border-box;
+} 
+
+.left {
+  flex: 1 1 500px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding-top: 0;   /* default */
+  margin-top: -70px; /* adjust this value as needed */
+}
+
+
+.right {
+  flex: 1 1 400px;
+  text-align: justify;
+}
+@media (max-width: 992px) {
+  .container1 {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .right {
+    width: 100%;
+    text-align: left;
+  }
+}
+/*** About Us End ***/
+
+
+/** DILG Mandate Start ***/
+#tab-2 {
+  width: 100vw;
+  margin-left: calc(-50vw + 50%);
+  color: white;
+  min-height: 100vh;
+  background-repeat: no-repeat;
+  background-size: contain;
+  
+}
+
+/*** DILG Mandate End ***/
+
+
+
+
+html {
+  background: rgb(0, 0, 0);
+  color: white;
+  text-align: center;
+  font-family: "Roboto", Helvetica, sans-serif;
+}
+
+
+
+.description {
+  max-width: 600px;
+  margin: 0 auto;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+div, img, footer {
+  position: relative;
+  box-sizing: border-box;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  margin-bottom: 20px;
+  text-transform: uppercase;
+  font-family: "Roboto Condensed", Helvetica, sans-serif;
+  font-weight: 300;
+}
+
+h1 { font-size: 36pt; }
+h2 { font-size: 24pt; }
+h3 { font-size: 18pt; }
+h4 { font-size: 16pt; }
+h5 { font-size: 14pt; }
+h6 { font-size: 12pt; }
+
+p {
+  font-size: 12pt;
+  margin-bottom: 12pt;
+}
+
+strong {
+  font-weight: 900;
+  font-family: "Roboto Condensed", Helvetica, sans-serif;
+  color: white;
+}
+
+a {
+  transition: color 0.25s ease-in-out;
+  font-family: "Roboto Condensed", Helvetica, sans-serif;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: #c5ecff; /* lighten(#afe1fa, 10%) ≈ #c5ecff */
+}
+
+a:visited {
+  color: #c5ecff;
+}
+
+li.active a,
+a:hover,
+a:active {
+  color: white;
+}
+
+.centered {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.centered-y {
+  position: absolute;
+  width: 100%;
+  top: 50%;
+  transform: translateY(-50%);  ;
+}
+
+
+.distribution-map {
+  position: relative;
+  width: 100%;
+  padding: 20px;
+  box-sizing: border-box;
+  margin: 0 auto;
+}
+
+.distribution-map > img {
+  width: 100%;
+  position: relative;
+  margin: 0;
+  padding: 0;
+}
+
+.distribution-map .map-point {
+  cursor: pointer;
+  outline: none;
+  z-index: 0;
+  position: absolute;
+  width: 20px;
+  height: 20px;
+  border-radius: 10px;
+  opacity: 0.8;
+  transform: translate(-50%, -50%);
+  transition:
+    opacity 0.25s ease-in-out 0.25s,
+    width 0.25s ease-in-out 0.25s,
+    height 0.25s ease-in-out 0.25s,
+    z-index 0.25s ease-in-out 0.25s;
+  background: rgba(208, 204, 83, 0.85);
+  border: 5px solid #b11e1e; /* darken(#afe1fa, 10%) ≈ #8fc6e4 */
+}
+
+.distribution-map .map-point .content {
+  opacity: 0;
+  transition: opacity 0.25s ease-in-out;
+  width: 100%;
+  height: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  overflow: overlay;
+}
+
+.distribution-map .map-point:active,
+.distribution-map .map-point:focus {
+  margin: 0;
+  padding: 0;
+  opacity: 1;
+  width: 300px;
+  height: 220px;
+  color: white;
+  z-index: 1;
+  transition:
+    opacity 0.25s ease-in-out,
+    width 0.25s ease-in-out,
+    height 0.25s ease-in-out;
+}
+
+.distribution-map .map-point:active .content,
+.distribution-map .map-point:focus .content {
+  opacity: 1;
+  transition:
+    opacity 0.25s ease-in-out 0.25s,
+    height 0 ease-in-out 0.25s,
+    overflow 0 ease-in-out 0.25s;
+  overflow: hidden;
+  
+}
+
+.distribution-map .map-point:active .content a:hover,
+.distribution-map .map-point:active .content a:active,
+.distribution-map .map-point:focus .content a:hover,
+.distribution-map .map-point:focus .content a:active {
+  color: #ffffff;
+}
+
+/*** About US End ***/
+
+
+/*** Footer Start ***/
+.footer .footer-item .btn-link {
+    line-height: 35px;
+    color: rgba(255, 255, 255, .5);
+    transition: 0.5s;
+}
+
+.footer .footer-item .btn-link:hover {
+    color: var(--bs-secondary) !important;
+}
+
+.footer .footer-item p.mb-4 {
+    line-height: 35px;
+}
+/*** Footer End ***/
+
+

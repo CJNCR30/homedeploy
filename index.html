@@ -1,0 +1,1814 @@
+<!DOCTYPE html>
+<html lang="en">
+<!-- deploymenmt -->
+    <head>
+        <meta charset="utf-8">
+        <title>NCRsync</title>
+        <meta content="width=device-width, initial-scale=1.0" name="viewport">
+        <meta content="" name="keywords">
+        <meta content="" name="description">
+
+        <!-- Google Web Fonts -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Raleway:wght@600;800&display=swap" rel="stylesheet"> 
+
+        <!-- Icon Font Stylesheet -->
+        <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.15.4/css/all.css"/>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+
+        <!-- Libraries Stylesheet -->
+        <link href="lib/lightbox/css/lightbox.min.css" rel="stylesheet">
+        <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+
+
+        <!-- Customized Bootstrap Stylesheet -->
+        <link href="css/bootstrap.min.css" rel="stylesheet">
+
+        <!-- Template Stylesheet -->
+        <!-- <link href="css/homepage.css" rel="stylesheet"> -->
+
+        <style>
+            /*** Key Officials Start ***/
+            :root {
+            --card-bg: #fff;
+            --card-border: #e0e7ff;
+            --accent: #4f46e5;
+            --text: #0f172a;
+            --muted: #6b7280;
+            --shadow: 0 6px 18px rgba(15,23,42,0.08);
+            font-family: Inter, Roboto, system-ui, -apple-system, "Segoe UI", Arial;
+            }
+
+            body {
+            background: linear-gradient(180deg, #f8fafc, #eef2ff);
+            padding: 40px;
+            color: var(--text);
+
+            }
+
+            .chart-wrap {
+            max-width: 1100px;
+            margin: 0 auto;
+            text-align: center;
+            position: relative;
+            }
+
+            h1 {
+            margin-bottom: 30px;
+            }
+
+            .top-level {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            justify-content: center;
+            margin-bottom: 40px;
+            position: relative;
+            }
+
+            .divider {
+            position: relative;
+            margin: 40px 0 50px 0;
+            }
+
+            .divider::before {
+            content: "";
+            display: block;
+            height: 4px;
+            width: 100%;
+            background-color: rgb(109, 57, 57);
+            opacity: 0.4;
+            margin: 0 auto;
+            }
+
+            .divider span {
+            position: absolute;
+            top: -12px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: #f8fafc;
+            padding: 0 12px;
+            font-weight: 600;
+            color: rgb(0, 0, 0);
+            font-size: 20px;
+            }
+
+            .grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+            justify-content: center;
+            margin-bottom: 40px;
+            position: relative;
+            }
+
+            .grid-lower {
+            display: flex;
+            justify-content: center;
+            gap: 80px;
+            margin-top: 40px;
+            }
+
+            .node {
+            background-color: rgb(109, 57, 57);
+            border: 1px solid var(--card-border);
+            box-shadow: var(--shadow);
+            padding: 20px 16px 16px 16px;
+            border-radius: 16px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+            min-width: 280px;
+            position: relative;
+            color: #ffffff;
+            }
+
+            .node:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 8px 20px rgba(15,23,42,0.12);
+            }
+
+            .avatar {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            overflow: hidden;
+            border: 4px solid #fff;
+            box-shadow: 0 6px 12px rgba(15,23,42,0.12);
+            margin-bottom: 12px;
+            }
+
+            .avatar img {
+            width: 100%;
+
+            height: 100%;
+            object-fit: cover;
+            }
+
+            .title {
+            font-weight: 700;
+            font-size: 16px;
+            margin-top: 6px;
+            }
+
+            .role {
+            font-size: 14px;
+            color: var(--muted);
+            margin-top: 4px;
+            color: rgb(255, 255, 255);
+            }
+/*** Key Officials End ***/
+/*** Mission & Vision ***/
+.responsive-img {
+  width: 125%;
+  height: auto;
+  display: block;
+
+  max-width: 125%; /* prevents it from exceeding container width */
+}
+/*** Mission & Vision End ***/
+
+/*** Card Start ***/
+/* Icon styling */
+.fruite .tab-class .nav-item a i {
+    font-size: 40px;
+    margin-bottom: 15px;
+    color: #fff;
+}
+
+/* Text inside cards */
+.fruite .tab-class .nav-item a span {
+    font-weight: 600;
+    font-size: 18px;
+    color: #fff !important;
+}
+
+/* Responsive: 2 per row on tablets, 1 per row on phones */
+/* Grid layout for the cards */
+.fruite .tab-class {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* 4 per row */
+  gap: 20px; /* space between cards */
+}
+
+/* Each card button styling */
+.fruite .tab-class .nav-item a {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  text-decoration: none;
+  background: #5bc0de;
+  color: #fff;
+  border-radius: 20px;
+  padding: 30px 20px;
+  transition: all 0.4s ease;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+  height: 220px; /* same height for all cards */
+  width: 100%; /* full width of grid cell */
+}
+
+/* Hover and active effects */
+.fruite .tab-class .nav-item a:hover {
+  background: #31b0d5;
+  transform: translateY(-5px);
+}
+
+.fruite .tab-class .nav-item a.active {
+  background: #31b0d5 !important;
+  transform: scale(1.05);
+}
+
+/* Responsive: adjust columns on smaller screens */
+@media (max-width: 992px) {
+  .fruite .tab-class {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 576px) {
+  .fruite .tab-class {
+    grid-template-columns: 1fr;
+  }
+}
+
+/*** Card End ***/
+
+/*** About US Start ***/
+
+  .container1 {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 2rem;
+  width: 100%;
+  max-width: 1200px; /* keeps it inside Bootstrap container */
+  margin: 0 auto;
+  padding: 20px;
+  box-sizing: border-box;
+} 
+
+.left {
+  flex: 1 1 500px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding-top: 0;   /* default */
+  margin-top: -70px; /* adjust this value as needed */
+}
+
+
+.right {
+  flex: 1 1 400px;
+  text-align: justify;
+  color: #000000;
+}
+@media (max-width: 992px) {
+  .container1 {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .right {
+    width: 100%;
+    text-align: left;
+  }
+}
+/*** About Us End ***/
+
+
+/** DILG Mandate Start ***/
+#tab-2 {
+  width: 100vw;
+  margin-left: calc(-50vw + 50%);
+  color: white;
+  min-height: 100vh;
+  background-repeat: no-repeat;
+  background-size: contain;
+  
+}
+
+/*** DILG Mandate End ***/
+
+
+
+
+html {
+  background: rgb(0, 0, 0);
+  color: white;
+  text-align: center;
+  font-family: "Roboto", Helvetica, sans-serif;
+}
+
+
+
+.description {
+  max-width: 600px;
+  margin: 0 auto;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+div, img, footer {
+  position: relative;
+  box-sizing: border-box;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  margin-bottom: 20px;
+  text-transform: uppercase;
+  font-family: "Roboto Condensed", Helvetica, sans-serif;
+  font-weight: 300;
+}
+
+h1 { font-size: 36pt; }
+h2 { font-size: 24pt; color:#000000}
+h3 { font-size: 18pt; }
+h4 { font-size: 16pt; }
+h5 { font-size: 14pt; }
+h6 { font-size: 12pt; }
+
+p {
+  font-size: 12pt;
+  margin-bottom: 12pt;
+}
+
+strong {
+  font-weight: 900;
+  font-family: "Roboto Condensed", Helvetica, sans-serif;
+  color: rgb(0, 0, 0);
+}
+
+a {
+  transition: color 0.25s ease-in-out;
+  font-family: "Roboto Condensed", Helvetica, sans-serif;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: #c5ecff; /* lighten(#afe1fa, 10%) ≈ #c5ecff */
+}
+
+a:visited {
+  color: #c5ecff;
+}
+
+li.active a,
+a:hover,
+a:active {
+  color: white;
+}
+
+.centered {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.centered-y {
+  position: absolute;
+  width: 100%;
+  top: 50%;
+  transform: translateY(-50%);  ;
+}
+
+
+.distribution-map {
+  position: relative;
+  width: 100%;
+  padding: 20px;
+  box-sizing: border-box;
+  margin: 0 auto;
+}
+
+.distribution-map > img {
+  width: 100%;
+  position: relative;
+  margin: 0;
+  padding: 0;
+}
+
+.distribution-map .map-point {
+  cursor: pointer;
+  outline: none;
+  z-index: 0;
+  position: absolute;
+  width: 20px;
+  height: 20px;
+  border-radius: 10px;
+  opacity: 0.8;
+  transform: translate(-50%, -50%);
+  transition:
+    opacity 0.25s ease-in-out 0.25s,
+    width 0.25s ease-in-out 0.25s,
+    height 0.25s ease-in-out 0.25s,
+    z-index 0.25s ease-in-out 0.25s;
+  background: rgba(218, 0, 0, 0.85);
+  border: 5px solid rgb(176, 170, 5); 
+}
+
+.distribution-map .map-point .content {
+  opacity: 0;
+  transition: opacity 0.25s ease-in-out;
+  width: 100%;
+  height: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  overflow: overlay;
+}
+
+.distribution-map .map-point:active,
+.distribution-map .map-point:focus {
+  margin: 0;
+  padding: 0;
+  opacity: 1;
+  width: 300px;
+  height: 220px;
+  color: rgb(0, 0, 0);
+  z-index: 1;
+  transition:
+    opacity 0.25s ease-in-out,
+    width 0.25s ease-in-out,
+    height 0.25s ease-in-out;
+}
+
+.distribution-map .map-point:active .content,
+.distribution-map .map-point:focus .content {
+  opacity: 1;
+  transition:
+    opacity 0.25s ease-in-out 0.25s,
+    height 0 ease-in-out 0.25s,
+    overflow 0 ease-in-out 0.25s;
+  overflow: hidden;
+  
+}
+
+.distribution-map .map-point:active .content a:hover,
+.distribution-map .map-point:active .content a:active,
+.distribution-map .map-point:focus .content a:hover,
+.distribution-map .map-point:focus .content a:active {
+  color: #ffffff;
+}
+
+
+/*** About US End ***/
+
+
+
+
+
+
+/*** DILG History Start ***/
+@import url(https://fonts.googleapis.com/css?family=Crimson+Text:400,700,900,400italic,700italic,900italic|Playfair+Display:400,700,900,400italic,700italic,900italic|Rock+Salt:400);
+
+*,
+:before,
+:after {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #1d1f20;
+    color: #e5e5e5;
+    font: 16px/1.25 'Crimson Text', sans-serif;
+    margin: 0;
+}
+
+#wrapper {
+    margin-left: auto;
+    margin-right: auto;
+    max-width: 80em;
+}
+
+#container {
+    float: left;
+    padding: 1em;
+    width: 100%;
+}
+
+
+
+/*** OPEN BOOK ***/
+.open-book {
+    background: #fff;
+    box-shadow: rgba(0,0,0,0.5) 0 1em 3em;
+    color: #000;
+    padding: 2em;
+}
+
+.open-book * {
+    position: relative;
+}
+
+/* Highlight */
+.open-book *::-moz-selection {
+    background: rgba(222,255,0,0.75);
+}
+
+.open-book *::selection {
+    background: rgba(222,255,0,0.75);
+}
+
+/* Header/Footer */
+.open-book header {
+    padding-bottom: 1em;
+}
+
+.open-book header *,
+.open-book footer * {
+    font: 700 1em/1.25 'Playfair Display', sans-serif;
+    letter-spacing: 0.125em;
+    margin: 0;
+}
+
+.open-book header * {
+    font-size: 0.75em;
+    text-transform: uppercase;
+}
+
+.open-book footer {
+    padding-top: 1em;
+}
+
+.open-book footer #page-numbers {
+    display: none;
+    list-style: none;
+    padding: 0;
+    text-align: left;
+}
+
+.open-book footer #page-numbers > li:last-child {
+    text-align: right;
+}
+
+/* Chapter Title */
+.open-book .chapter-title {
+    background: url(data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4NCjxzdmcgdmVyc2lvbj0iMS4xIiBpZD0iTGF5ZXJfMSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB4bWxuczp4bGluaz0iaHR0cDovL3d3dy53My5vcmcvMTk5OS94bGluayIgeD0iMHB4IiB5PSIwcHgiDQoJIHZpZXdCb3g9IjAgMCA2NCA2NCIgc3R5bGU9ImVuYWJsZS1iYWNrZ3JvdW5kOm5ldyAwIDAgNjQgNjQ7IiB4bWw6c3BhY2U9InByZXNlcnZlIj4NCiAgICA8Zz4NCiAgICAJPHBhdGggZD0iTTAsMzJMMzIsMGwzMiwzMkwzMiw2NEwwLDMyeiBNOCwzMmwyNCwyNGwyNC0yNEwzMiw4TDgsMzJ6IE0xNiwzMmwxNi0xNmwxNiwxNkwzMiw0OEwxNiwzMnogTTI0LDMybDgsOGw4LThsLTgtOEwyNCwzMnoiIC8+DQogICAgPC9nPg0KPC9zdmc+) bottom center no-repeat;
+    background-size: 0.5em 0.5em;
+    font: 700 7vw/1.25 'Playfair Display', sans-serif;
+    letter-spacing: 0.125em;
+    margin: 0 0 1em 0;
+    padding: 1em 0;
+    position: relative;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+.open-book .chapter-title:before,
+.open-book .chapter-title:after {
+    border: solid 0 #000;
+    border-width: 0.05em 0;
+    bottom: calc((0.125em / 2) * 3);
+    content: '';
+    height: 0.15em;
+    position: absolute;
+    width: calc(50% - (1em / 2));
+}
+
+.open-book .chapter-title:before {
+    left: 0;
+}
+
+.open-book .chapter-title:after {
+    right: 0;
+}
+
+/* Body Copy */
+.open-book article {
+    line-height: 1.5;
+}
+
+.open-book article *:not(.chapter-title):not(hr):not(dl) {
+    margin: 0 auto;
+    max-width: 28.125em;
+}
+
+.open-book article p {
+    text-indent: 2em;
+    text-align: left;
+}
+
+.open-book .chapter-title + p:first-of-type {
+    text-indent: 0;
+}
+
+.open-book .chapter-title + p:first-of-type:first-letter {
+    float: left;
+    font: 700 3em/0.65 'Playfair Display', sans-serif;
+    padding: 0.15em 0.05em 0 0;
+    text-transform: uppercase;
+}
+
+.open-book article > ul,
+.open-book article > ol {
+    padding-left: 3em;
+    text-align: left;
+}
+
+.open-book article > ul ul {
+    padding-left: 1em;
+}
+
+.open-book a {
+    background: url(data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4NCjxzdmcgdmVyc2lvbj0iMS4xIiBpZD0iTGF5ZXJfMSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB4bWxuczp4bGluaz0iaHR0cDovL3d3dy53My5vcmcvMTk5OS94bGluayIgeD0iMHB4IiB5PSIwcHgiDQoJIHZpZXdCb3g9IjAgMCA4MDAgNTAiIHN0eWxlPSJlbmFibGUtYmFja2dyb3VuZDpuZXcgMCAwIDgwMCA1MDsiIHhtbDpzcGFjZT0icHJlc2VydmUiPg0KCTxzdHlsZSB0eXBlPSJ0ZXh0L2NzcyI+DQoJCS5zdDB7ZmlsbDojMDAwMENDO30NCgk8L3N0eWxlPg0KCTxnIGlkPSJZMkJjMjcudGlmIj4NCgkJPGc+DQoJCQk8cGF0aCBjbGFzcz0ic3QwIiBkPSJNNDMwLjksNDkuMmMtMSwwLTIsMC0zLDBjLTAuMS0wLjMtMC4yLTAuOC0wLjQtMC44Yy0xLjgtMC40LTQtMC4zLTUuNC0xLjNjLTEuOC0xLjQtNC4zLDAuMS01LjgtMS45Yy00LjMtMS04LjUtMi4zLTEyLjgtMi45Yy0zLjQtMC41LTYuOS0wLjEtMTAuMy0wLjFjLTAuMywwLjgtMC41LDEuNC0wLjcsMmMtMC41LTAuMy0wLjktMC42LTEuNC0xYy0wLjIsMS4yLTAuMywyLjEtMC42LDMuN2MtMS0xLjMtMS41LTIuMS0xLjktMi42Yy0yLjgsMC01LjMtMC41LTcuNCwwLjFjLTIuMiwwLjctMy43LDAuOC01LjktMC4xYy0yLjItMC45LTIuOS0yLjYtNC00Yy0yLjUsMS4yLTUuMSwxLjEtNy41LDAuMmMtMS4yLTAuNS0yLTAuNi0zLjEsMC4xYy0xLjIsMC43LTIuNiwxLTMuOSwxLjRjLTAuMiwwLjEtMC42LTAuMi0wLjgtMC4zYy0xLjItMS4zLDIuNC0yLjMsMC0zLjdjLTIuNiwxLjYtNS4yLDMuMy04LDVjLTAuOCwwLTEuOSwwLjMtMi43LTAuMWMtMi40LTEuMS00LjgtMi4zLTYuOS0zLjljLTEuOS0xLjUtMy45LTIuMi02LjItMmMtMSwwLjEtMiwwLTIuOCwwYy0wLjgtMS4xLTEuNC0yLTIuNy0zLjljMCwyLjMsMCwzLjYsMCw0LjljLTMuNywwLjgtNywxLjYtMTAuMywyLjNjLTEuNC0xLjgtMi42LTMuMi0zLjktNC45Yy0wLjQsMC44LTAuNiwxLjItMC43LDEuNmMtMC44LDMuMi0xLDMuMS00LjIsMi4zYy0yLjktMC43LTUuNC0yLjQtOC40LTMuNmMtMS42LDItMy4yLDQtNS4yLDYuNWMtMy44LTIuMi03LjgsMi0xMS45LDBjLTAuNCwwLjMtMC44LDAuNS0xLjIsMC44Yy0xLjQtMC45LTIuNy0xLjgtMy44LTIuNWMtMC44LTIuNy0xLjYtNS4yLTIuNC04LjJjLTEuMiwxLjMtMS45LDIuMi0zLDMuNGMwLDEsMCwyLjUsMCwzLjljLTUuMSwwLjYtOS45LDIuMS0xNS4xLDAuOWMwLTEsMC0xLjcsMC0yLjljLTEuMSwwLjUtMS45LDAuOS0yLjcsMS4zYy0xLjYtMC42LTMuMS0xLjItNC44LTEuOWMtMC42LDAuOC0xLjIsMS44LTEuOSwyLjhjLTAuNC0wLjktMC44LTEuNy0xLjItMi40YzAuMi0wLjQsMC40LTAuOSwxLjEtMi4yYy0zLDEuNS01LDIuNS03LjEsMy42Yy0xLTMtMy40LTQuNS02LTUuN2MtMC41LDAuNi0xLjEsMS4xLTEuNSwxLjZjMC41LDAuOSwwLjgsMS41LDEuMSwyLjJjLTAuOCwwLTEuMSwwLTEuNywwYy0wLjItMS0wLjQtMi0wLjctMy41Yy0xLjMsMC45LTIuMywxLjYtMy4zLDIuM2MtMC4yLTAuNi0wLjUtMS4yLTAuOC0yYy0xLjEsMS41LTIuMSwyLjktMyw0LjJjLTUuMywwLjQtNS45LTUtOS4xLTYuOWMtMC43LDEtMS40LDItMiwzYy0xLjgtMC40LTMuMy0wLjgtNC44LTEuMWMtMC4yLDAtMC40LDAuMy0wLjYsMC41YzAuMywwLjMsMC42LDAuNiwxLDFjLTAuOCwwLjYtMS42LDEuMS0yLjUsMS43Yy0wLjUtMS0wLjgtMS42LTEuMi0yLjVjLTEuNSwwLjgtMi44LDEuNi0zLjgsMi4yYy0wLjcsMS43LTEuMiwyLjktMS42LDQuMWMtMS40LTEuNy0yLjYtMy4yLTQuMS01YzAtMC40LDAtMS4yLDAtMS45Yy0xLjcsMC0zLjEsMC0zLjksMGMtMy4xLDEuOS01LjYsMy40LTguMiw1LjFjLTAuNC0wLjgtMC43LTEuNS0xLjEtMi4yYy0wLjYsMC0xLjMsMC0yLjEsMGMtMC42LDAuNi0xLjMsMS4zLTIsMS45Yy0wLjUtMC40LTEtMC43LTEuOC0xLjNjLTEsMS40LTEuOSwyLjctMi44LDMuOWMtMC4xLDAuMi0wLjQsMC4xLTAuNywwLjJjLTAuMi0xLTAuNC0xLjktMC42LTMuMmMtMC41LDEtMC44LDEuNy0xLjUsMy4zYzAtMi4yLDAtMy40LDAtMy41Yy0xLjktMS45LTMuMS0zLjEtNC4zLTQuM2MtMy41LDEuMS0zLDUuNC00LjgsNy42Yy00LjgsMC41LTkuMywwLjktMTMuOCwxLjRjLTAuMS0xLjEtMC4yLTEuOS0wLjMtMi45Yy0xLjUsMC0yLjksMC00LjIsMGMtMS40LDAuNy0yLjgsMS4zLTQuMiwyYy0wLjMtMC45LTAuNi0xLjQtMC45LTIuM2MtNi43LDAuNi0xMi41LDQuNC0xOSw2LjNjLTAuOS0xLjItMS45LTIuMy0yLjYtMy4zYy0zLDEuOC01LjYsMy4xLTguNywxLjJjLTAuNSwxLTEuMSwxLjktMS42LDIuN2MtMi43LDAuOC0zLjMtMS4yLTQtMi43Yy0yLjIsMC40LTQuMiwwLjctNS45LDFjLTAuOS0wLjktMS41LTEuNS0yLjEtMi4xYy0xLjIsMC42LTUuOSwxLjEtNi44LDEuMmMtMi41LDAuMi00LjksMC42LTguMSwxYy0wLjIsMC40LTAuNywxLjMtMS4xLDJjLTItMC42LTMuNS0xLjEtNS4zLTEuNmMtMC42LDAuOC0xLjEsMS42LTIuMSwyLjljLTAuNy0xLjktMS4yLTMuMi0xLjctNC44Yy0xLDEuMi0xLjgsMi40LTIuMywzYy0xLjgsMC0zLDAtNCwwYy0wLjEtMS0wLjEtMS44LTAuMi0yLjNjLTIsMC4zLTQuMSwwLTUuNSwwLjljLTIuMywxLjMtNC44LDEuMS02LjcsMC41Yy0yLjMtMC44LTQuNi0xLjMtNi41LTAuM2MtMi4xLDEuMS00LjctMC41LTYuNCwxLjVjMCwwLjEtMC41LTAuMy0xLTAuNWMwLjQtMSwwLjktMS45LDEuMy0yLjljLTAuOS0wLjctMS42LTEuMi0yLjgtMi4xYy0xLjYsMy4xLTMsNS44LTQuNCw4LjVjLTEsMC0yLDAtMywwYy0wLjEtMC4zLTAuMi0wLjgtMC40LTAuOGMtMS44LTAuNC00LTAuMy01LjQtMS4zYy0xLjgtMS4zLTQuMywwLTUuOC0xLjlDMTAuOSw0NC4xLDUuNiw0Mi45LDAsNDEuN2MwLTguMSwwLTE2LjYsMC0yNS4yYzEtMC45LDIuMy0xLjcsMS44LTMuOGMtMC42LTAuNy0wLjYtMS41LTEuNS0yLjZDMS45LDguMSwyLjYsNiw0LjQsMy44YzEuMywwLjYsMi41LDEuMSwzLjcsMS42QzcuNSw4LDcuOCwxMC4yLDkuMywxMi4yYzAuNiwwLDEuMywwLDIuNCwwYzAuNy0wLjgsMS42LTIsMi43LTMuNGMwLjQsMS4xLDAuNiwxLjcsMC44LDIuMmMyLjYsMCw1LjEsMCw3LjksMGMwLTEuNCwwLTIuNSwwLTMuNWMxLTAuNCwxLjgtMC43LDIuOC0xLjJjMi4yLDEuOSw0LjYsMy45LDYuNyw1LjhjMS4yLDAsMi4xLDAsMi41LDBjMS4zLTEuNiwyLjMtMi43LDMuMy0zLjljMC41LDAuOSwwLjksMS42LDEuNiwyLjZjMS0xLjUsMS42LTIuNSwyLjMtMy41YzIuOSwwLDMtMC4xLDUuNSwxLjJjNC4xLDIuMiw4LjYsMi40LDEyLjcsMS4zYzMuMi0wLjgsNi4xLTAuMyw5LjItMC42YzMuMi0wLjQsNi4zLDAuMiw5LjQsMS41YzIuNywxLjEsNS41LDEsNy43LTAuOWMyLjctMi4zLDUuNC00LjQsOC42LTUuM2MxLjIsMC40LDIuMywwLjcsNCwxLjJjMC42LDEuNiwxLjQsMy40LDIuMiw1LjVjMC42LTEsMS4zLTIsMS43LTIuN2MxLjUtMC41LDIuOS0wLjksNC4xLTEuM2MwLjYsMS40LDEuMiwyLjcsMiw0LjRjMi42LTYuMiw4LTYuOSwxMy4yLTguNWMyLjEsMy40LDQuMiw2LjksNi42LDEwLjdjMS0xLjksMS42LTMuMywyLjMtNC42YzAuNywwLDEuNCwwLDIsMGMtMC4zLTAuMy0wLjYtMC42LTAuOS0xYzAuOC0wLjEsMS43LTAuMywyLjUtMC40Yy0wLjEtMC4yLTAuMy0wLjQtMC40LTAuNWMtMS41LDAtMi45LDAtNCwwYy0wLjgtMC43LTEuMy0xLjEtMS40LTEuMmMwLjQtMS44LDAuNy0zLjMsMS00LjdjMC45LDAsMS43LDAsMi40LDBjMC4yLDAuNywwLjQsMS4zLDAuNSwxLjZjMi4xLDAuNiwzLjksMS4xLDUuNSwxLjZjMC4yLDAuNywwLjUsMS4yLDAuNywxLjhjMS4yLTAuNSwyLjQtMC43LDMuMi0xLjRjMS40LTEuMiwyLjUtMi42LDMuOS00LjJjMC42LDIuNCwxLjEsNC4zLDEuNiw2LjNjLTIuNCwwLjEtNC4zLDAuMi02LjMsMC40YzAuNiwwLjcsMC45LDEsMS4xLDEuNWMwLjIsMC40LDAuMiwwLjksMC4zLDEuM2MxLjYtMC4xLDMsMC40LDQuMy0wLjljMC43LTAuNywyLTAuOCwzLTFjMC40LTAuMSwwLjksMC4yLDEuMiwwLjJjMC4yLDEuMSwwLjMsMS45LDAuNiwzLjRjMS4zLTEuMSwyLjItMS44LDMuMy0yLjdjMC44LDEuMSwxLjcsMi4yLDIuMSwyLjhjMy40LDEsMy44LTEuMyw0LjktMy40YzAuOSwxLjMsMS40LDIsMi4xLDMuMWMxLTAuOSwxLjgtMS43LDIuNi0yLjRjMC4zLDAuNywwLjcsMS40LDEsMi4xYzEuNC0wLjQsMi41LTEsMi40LTIuNmMxLjYsMC4xLDEuOC0xLjUsMi42LTIuN2MwLjQsMS4xLDAuNiwxLjcsMC43LDJjMi4xLTEuMiw0LjEtMi40LDYuMi0zLjdjMC4zLDAuMywwLjcsMC42LDEuMiwxYzAuNy0xLDEuMy0yLDEuOS0zYzEuNywwLDMuMywwLDUuMiwwYzAuNSwwLjksMS4xLDEuOCwxLjYsMi42YzUtMS42LDkuOC0wLjUsMTQuNSwxLjdjMC41LDEuNSwxLjEsMywxLjgsNS4yYzEuNy0zLjYsMy4yLTYuNiw0LjYtOS41YzIsMS42LDQsMC42LDUuOSwxYzIsMC40LDMuOSwwLjgsNiwxLjNjMCwxLjQsMCwyLjUsMCwzLjljMS41LTEuMSwyLjgtMiw0LTIuOWMwLjQtMC4yLDAuOS0wLjIsMS4yLTAuM2MwLjYsMS4xLDEuMiwyLDEuOCwzYzEuOSwwLDQsMC42LDUuNS0wLjFjMi45LTEuMyw1LjgtMC42LDktMWMwLjQsMC41LDAuOSwxLjIsMS41LDEuN2MwLjcsMC42LDEuNSwxLDIuOCwxLjljMC0yLjYsMC00LjUsMC02LjVjMS44LDAsMy4zLDAsNC41LDBjMi44LDEuNCwwLjgsNC4xLDIuMiw2LjJjMS44LTAuOCwzLjYtMS42LDUuMi0yLjNjMC4yLTEuNCwwLjQtMi4yLDAuNS0yLjljMy42LDAuNiw2LjgsMS40LDEwLjEsMS43YzIuMSwwLjIsNC4xLDAuMyw1LjgsMS43YzEuMiwxLDIuNiwxLjYsNC4xLDIuNWM1LjgtMS44LDEwLjYtNi43LDE2LjktNi4xYzEuOCwxLjMsMy4yLDIuMiw0LjYsMy4zYzEuNCwxLjEsMi42LDIuMyw0LjQsMy44YzAsMC4yLDAsMSwwLDEuOWMxLjgtMC44LDIuNC0yLjcsNC4zLTMuMWMxLjYtMC4zLDIuOS0xLjgsNC41LTIuOWMxLjIsMC4xLDIuNywwLjIsNC4zLDAuM2MtMC41LDEuMS0wLjgsMS45LTEuMywzLjFjMi0wLjksMy40LTEuNSw0LjctMi4xYzAuMywwLjgsMC41LDEuMywwLjgsMmMwLjktMC40LDEuNS0wLjcsMi4yLTEuMWMwLjIsMC42LDAuNCwxLjIsMC43LDEuOWMxLjgtMC4zLDMuNywwLjQsNS4zLTAuOGMwLjMsMC4zLDAuNiwwLjUsMC45LDAuOGMwLjctMSwxLjQtMi4xLDIuMS0zLjFjMC4yLDAsMC40LTAuMSwwLjUsMGMwLjUsMC4zLDEuMSwwLjcsMSwwLjZjMi45LTAuMyw1LjItMC41LDcuNS0wLjhjMC4yLDEuMywwLjQsMi4yLDAuNiwzLjRjMy01LjgsMTAuNS01LjksMTMuOC0zLjZjMC44LDEuMiwxLjUsMi4zLDIuMSwzLjFjMS41LDAsMi42LDAsMy44LDBjLTAuNy0xLjMtMS4zLTIuMy0xLjktMy40YzEuMS0wLjUsMi4yLTEuMSwzLjYtMS43YzAuMywxLjMsMC41LDIuMywwLjYsMi45YzAuOSwwLjUsMS40LDAuNywyLDFjLTAuNiwxLjEtMSwxLjktMS41LDNjMS40LDAuOSwyLjcsMS42LDQuMSwyLjRjMC43LTEuMSwxLjItMiwxLjgtMi45YzAuMiwxLjYsMCwzLjYtMC41LDQuOWMtMC4xLDAuMiwwLjIsMC42LDAuMywwLjljMC4xLDAuMSwwLjMsMC4yLDAuNCwwLjJjMC4zLDAsMC42LTAuMSwwLjktMC4yYzAuNi0yLjksMC42LTIuOSwzLjMtNC41Yy0wLjQtMS0wLjctMS45LTEuMy0zLjNjMS4xLDAsMS43LTAuMSwyLjQsMGMwLjYsMC4xLDEuMiwwLjMsMS44LDAuNGM0LjgsMC44LDkuNCw0LDE0LjcsMS4yYzEsMS4yLDEuOSwyLjQsMi43LDMuM2MyLjYsMC4yLDMuOS0wLjcsMy43LTMuM2MtMC42LTAuOC0xLjQtMS43LTIuMy0yLjhjMS43LTIuMiwzLjMtNC4xLDUtNi4yYzEuMywwLjYsMi4zLDEsMi44LDEuM2MwLjcsMi44LDEuMiw1LDEuNyw3YzMuMSwwLjksMy43LTIsNS42LTIuN2MwLjMsMC43LDAuNSwxLjMsMC42LDEuN2MyLjYsMCw1LjEsMCw3LjcsMGMwLTEuMywwLTIuNCwwLTMuNGMxLTAuNSwxLjgtMC45LDMtMS41YzIuMSwxLjksNC40LDQsNi42LDZjMSwwLDIsMCwyLjYsMGMxLjItMS41LDIuMi0yLjcsMy4xLTMuOWMwLjgsMC45LDEuMywxLjUsMS45LDIuMmMwLjktMS40LDEuNS0yLjQsMi4zLTMuN2MxLjgsMC42LDMuNiwwLjgsNSwxLjZjNC4xLDIuNCw4LjUsMi4yLDEyLjgsMS42YzYuNi0wLjksMTIuNS0xLjQsMTcuMiwwLjJjMi4zLDAuOCw0LjYsMS4yLDYuNiwwLjljNC0yLjUsNy42LTQuOCwxMC42LTYuOGMyLDAuNiwzLjIsMC45LDQuNSwxLjNjMC43LDEuOCwxLjUsMy42LDIuMyw1LjZjMC43LTEuMSwxLjItMiwxLjgtMi45YzEuNC0wLjQsMi44LTAuOSw0LjEtMS4yYzAuNiwxLjUsMS4xLDIuOCwxLjgsNC41YzIuNy02LjMsOC4yLTcuMSwxMy41LTguNWMyLDMuNCw0LDYuOCw2LjQsMTAuN2MwLjktMS45LDEuNi0zLjMsMi4xLTQuM2MxLjQtMC42LDIuNi0xLjIsNC44LTIuMWMtMy0wLjgtNS41LDAuNi02LjctMS40YzAuNC0xLjgsMC43LTMuMywxLTQuOWMwLjgsMCwxLjYsMCwyLjUsMGMwLjEsMC41LDAuMiwxLDAuMywxLjZjMS44LDAuNSwzLjgsMS4xLDUuNywxLjZjMC4zLDAuNiwwLjUsMS4zLDEsMi4zYzIuNi0yLDQuOC0zLjcsNy01LjRjMC41LDEuOSwwLjksMy43LDEuNSw1LjljLTIuMywwLTQuMywwLTYuMiwwYzAuNSwxLjEsMC45LDEuOSwxLjMsMi44YzIuNCwwLjYsNC4zLTAuMyw2LjEtMS43YzAuNS0wLjQsMS41LTAuMSwyLjMtMC4xYzAuMiwxLjIsMC40LDIuMSwwLjcsMy40YzEuMy0wLjksMi4yLTEuNiwzLjctMi43YzAuOSwxLDEuOSwyLjEsMywzLjNjMS45LDAuMiwyLjctMS4xLDMuMS0yLjdjMC0wLjIsMC42LTAuMiwxLjEtMC4zYzAuMiwwLjMsMC40LDAuNiwwLjcsMWMwLjMsMC40LDAuNiwwLjksMS40LDIuMWMwLjktMS4zLDEuNC0yLjEsMi0zYzAsMCwwLjIsMC4xLDAuMywwLjJjMC4yLDAuNiwwLjQsMS4yLDAuNiwxLjhjMS43LTAuOSwzLjctMi43LDUuMy00LjljMC4yLDAuNiwwLjUsMS4xLDAuNiwxLjZjMi4xLTEuMiw0LjItMi40LDYuMi0zLjdjMC40LDAuMywwLjcsMC42LDEuMiwxYzAuNi0xLjEsMS4yLTIsMS43LTIuOWMxLjgsMCwzLjYsMCw1LjQsMGMwLjYsMSwxLjEsMS45LDEuNCwyLjNjNS4yLTEsMTAtMC42LDE0LjcsMi4xYzAuNSwxLjMsMSwyLjksMS43LDUuMWMxLjctMy41LDMuMS02LjUsNC42LTkuNmMwLjQsMC4zLDAuNiwwLjcsMC44LDAuN2MyLjQsMC4yLDQuOSwwLjQsNi44LDAuNWMxLjcsMC41LDIuOCwwLjksNCwxLjNjMC4xLDEuMiwwLjMsMi40LDAuNCwzLjdjMS45LTEuMiwzLjQtMi4zLDUtMy4zYzAuOCwxLjMsMS41LDIuMywyLjIsMy40YzQuOC0wLjUsOS41LTEsMTMuNy0xLjRjMS43LDEuNCwyLjksMi41LDQuNyw0LjFjMC4xLTIuNCwwLjEtNCwwLjItNS42YzAtMC40LDAuMi0wLjksMC40LTEuM2MxLjUsMCwyLjgsMCw0LjEsMGMwLjUsMC41LDEsMSwxLjYsMS42YzAsMS4zLDAsMi43LDAsNC4yYzIuNSwwLjYsNC4xLTAuNiw1LjctMi4xYzAuMi0wLjksMC4zLTEuOCwwLjUtMi44YzQuNSwxLjIsOC44LDIuNCwxMy4yLDJjMi4zLDEuNCw0LjQsMi43LDcsNC4yYzIuMy0xLjEsNS0yLjQsNy42LTMuN2MzLTEuNSw2LTIuOSw5LjQtMi41YzIuOSwyLjIsNS43LDQuNSw4LjUsNi43YzAuMSwwLjgsMC4yLDEuNSwwLjMsMmMyLjktMiw1LjctMy44LDguMy01LjZjMS41LDAsMywwLDQuNiwwYy0wLjEsMC43LTAuMiwxLjEtMC40LDEuNmMtMC4xLDAuMy0wLjQsMC42LTEuNCwxLjljMi42LTEuMiw0LTEuOCw1LjQtMi41YzAuMiwwLjcsMC40LDEuMywwLjcsMi4xYzAuOC0wLjUsMS41LTAuOCwyLjItMS4yYzAuMiwwLjYsMC40LDEuMSwwLjYsMS43YzIuMiwxLjEsNC4zLTEsNi42LDBjMC42LTEsMS4zLTIsMi0zYzAuOSwwLjUsMS42LDAuOSwyLjIsMS4zYzIuMy0xLjYsNC42LTEuMSw3LjEtMC45YzAsMS4xLDAsMS45LDAsMi43YzEuMi0zLDMuNi0zLjcsNi40LTMuOWMyLjctMi43LDUsMC42LDcuMywwLjJjMC45LDEuNSwxLjcsMi43LDIuMywzLjdjMS40LDAsMi41LDAsMy43LDBjLTAuNi0xLjMtMS4yLTIuNC0xLjgtMy42YzEuMy0wLjUsMi40LTEsMy42LTEuNWMwLjIsMS4zLDAuMywyLjIsMC41LDIuOWMwLjgsMC4zLDEuMywwLjUsMi4xLDAuOGMtMC41LDEuMS0wLjksMS45LTEuNSwzYzEuMywwLjksMi42LDEuNywzLjksMi41YzAuNy0xLDEuMy0yLDEuOS0yLjljMC4yLDAuMSwwLjQsMC4yLDAuNiwwLjNjLTAuMywxLjgtMC42LDMuNi0xLDUuNWMwLjUsMC4xLDAuOSwwLjEsMS40LDAuMmMwLjQtMS4xLDAuNS0yLjMsMS4xLTMuMWMwLjYtMC44LDEuNi0xLjIsMi41LTEuN2MtMC41LTEuMS0wLjktMS45LTEuMy0yLjljMy4xLTEsNS41LDAuNyw4LjEsMS4xYzEuOCwwLjMsMy41LDEuNCw1LjMsMS41YzEuNywwLjEsMy40LTAuNiw1LjEtMC45YzEuNywwLjgsMi4yLDMuNCw0LjcsM2MwLDguNywwLDE3LjMsMCwyNmMtMi4zLDAtNC42LDAtNi43LDBjLTAuMywwLjktMC41LDEuNC0wLjcsMmMtMC41LTAuNC0wLjgtMC43LTEuNC0xLjFjLTAuMiwxLjEtMC4zLDItMC40LDIuN2MtMC42LTAuNi0xLjMtMS4zLTEuOC0xLjhjLTMsMC4yLTUuNSwwLTcuOCwwLjVjLTUuMSwxLjItNy4xLDAuNS05LjUtNC4xYy0yLjcsMS01LjIsMS4xLTcuOSwwLjFjLTAuNy0wLjMtMS42LTAuNS0yLjMtMC4zYy0xLjUsMC41LTIuOCwxLjMtNC4yLDEuOWMtMC4zLDAuMS0wLjktMC4yLTEuNC0wLjNjMC40LTEuMiwwLjgtMi4zLDEuNS00LjRjLTMuNywyLjMtNi41LDMuOS05LjYsNS45Yy00LjctMC40LTguMy0zLjktMTIuOC02LjJjLTEuOCwwLTMuOCwwLTUuMywwYy0wLjgtMS4xLTEuNS0yLTIuNy0zLjZjMCwyLjEsMCwzLjIsMCw0LjNjLTMuOCwxLjYtNy42LDIuNC0xMC44LDIuM2MtMS4xLTEuMy0yLjMtMi43LTMuNi00LjNjLTEsMS44LTAuNCw0LjItMy40LDQuNWMtMi45LTEuMi02LjMtMi43LTkuOS00LjJjLTEuNiwyLTMuMiw0LTUsNi4zYy00LTEuNS04LDEuOC0xMi4xLDAuMmMtMC41LDAuMy0wLjksMC41LTEuMywwLjdjLTEuNC0xLTIuNy0xLjgtMy42LTIuNWMtMC45LTIuOC0xLjctNS4yLTIuNS03LjljLTEuMiwxLjItMiwyLTMsM2MwLDEuMywwLDIuOCwwLDQuMWMtNSwwLjUtOS43LDItMTQuNiwwLjljLTAuMi0wLjktMC4zLTEuOC0wLjYtM2MtMS4xLDAuNS0xLjksMC45LTIuNiwxLjNjLTEuNy0wLjYtMy4yLTEuMi00LjktMS44Yy0wLjUsMC45LTEuMSwxLjgtMS43LDIuOGMtMC40LTAuOS0wLjktMS44LTEuMi0yLjRjMC4yLTAuNywwLjMtMS4xLDAuNy0yLjFjLTIuNywxLjQtNC43LDIuNC02LjcsMy40Yy0xLjgtMy4zLTQuOC02LjEtNi4xLTUuNmMtMC40LDAuNC0wLjksMC45LTEuMywxLjVjMC4zLDAuNywwLjYsMS4zLDEuMSwyLjNjLTAuOC0wLjEtMS4zLTAuMS0xLjgtMC4xYy0wLjItMS4yLTAuMy0yLTAuNi0zLjVjLTEuNCwxLjEtMi4zLDEuOC0zLjMsMi41Yy0wLjMtMC44LTAuNS0xLjMtMC44LTIuMmMtMS4xLDEuNi0yLjEsMi45LTMuMSw0LjRjLTIuMy0wLjgtNC43LTAuOC01LjYtMy44Yy0wLjUtMS40LTIuMS0yLjMtMy4xLTMuNGMtMC44LDEuMS0xLjUsMi4xLTIuMiwzLjFjLTEuOS0wLjUtMy41LTAuOS01LjUtMS40YzAuNSwxLDAuNywxLjQsMSwyYy0wLjgsMC41LTEuNiwwLjktMi40LDEuM2MtMC40LTEtMC43LTEuNi0xLjEtMi40Yy0xLjUsMC44LTIuNywxLjQtMy44LDJjLTAuNywxLjYtMS4yLDMtMS44LDQuM2MtMS40LTEuOC0yLjYtMy4zLTMuOC00LjhjLTAuMS0wLjctMC4xLTEuNS0wLjItMi4xYy0xLjgsMC0zLjMsMC00LDBjLTMuMSwxLjktNS42LDMuNC04LjMsNWMtMC40LTAuOC0wLjctMS41LTEuMy0yLjZjLTEuNCwwLjctMi43LDEuNC00LjEsMi4xYy0wLjMtMC4yLTAuOS0wLjUtMS42LTFjLTEsMS40LTEuOSwyLjctMi44LDMuOWMtMC4xLDAuMS0wLjQsMC4xLTAuNywwLjFjLTAuMi0xLTAuMy0xLjgtMC41LTMuMWMtMC41LDEuMS0wLjgsMS43LTEuNiwzLjNjMC0yLjIsMC0zLjUsMC00LjdjLTAuMywwLjItMC42LDAuMy0wLjgsMC41Yy0xLjEtMS4yLTIuMy0yLjMtMy42LTMuNmMtMy4zLDEuMi0yLjksNS40LTQuNyw3LjZjLTQuOSwwLjUtOS4zLDAuOS0xMy44LDEuNGMtMC4xLTEuMi0wLjItMi0wLjMtMi45Yy0xLjUsMC0yLjksMC00LjIsMGMtMS41LDAuNy0yLjksMS4zLTQuMiwyYy0wLjMtMC45LTAuNi0xLjUtMC45LTIuNGMtNi43LDEtMTIuNSw0LjQtMTkuMSw2LjZjLTAuOS0xLjItMS45LTIuNC0yLjYtMy40Yy0yLjksMS45LTUuNSwyLjktOC43LDEuMmMtMC41LDAuOS0xLjEsMS45LTEuNiwyLjhjLTAuNywwLTEuMywwLTIuMiwwYy0wLjYtMC45LTEuMy0yLTEuOC0yLjhjLTIuMSwwLjMtNC4xLDAuNy01LjgsMC45Yy0wLjktMC45LTEuNS0xLjUtMi4xLTIuMWMtMS4zLDAuNi01LjgsMS4xLTYuOCwxLjJjLTIuNSwwLjItNC45LDAuNi04LjEsMWMtMC4yLDAuNC0wLjYsMS4zLTEsMmMtMi0wLjYtMy41LTEuMS01LjMtMS42Yy0wLjYsMC44LTEuMSwxLjYtMiwzYy0wLjctMi0xLjItMy4zLTEuNy00LjdjLTEsMS4xLTEuOSwyLjItMi40LDIuOGMtMS45LDAtMi45LDAtNCwwYy0wLjEtMS0wLjEtMS44LTAuMi0yLjRjLTIsMC4zLTQuMSwwLTUuNiwwLjljLTIuMywxLjMtNC44LDEuMS02LjcsMC41Yy0yLjMtMC44LTQuNS0xLjMtNi41LTAuM2MtMi4xLDEuMS00LjctMC41LTYuNCwxLjVjMCwwLjEtMC41LTAuMy0xLTAuNWMwLjQtMC45LDAuOS0xLjksMS4zLTIuOWMtMC45LTAuNy0xLjYtMS4yLTIuOC0yLjFDNDMzLjgsNDMuOCw0MzIuNCw0Ni41LDQzMC45LDQ5LjJ6Ii8+DQoJCTwvZz4NCgk8L2c+DQo8L3N2Zz4=) bottom repeat-x;
+    background-size: auto 0.25em;
+    color: inherit;
+    text-decoration: none;
+}
+
+.open-book s,
+.open-book strike {
+    background: url(data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4NCjxzdmcgdmVyc2lvbj0iMS4xIiBpZD0iTGF5ZXJfMSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB4bWxuczp4bGluaz0iaHR0cDovL3d3dy53My5vcmcvMTk5OS94bGluayIgeD0iMHB4IiB5PSIwcHgiDQoJIHZpZXdCb3g9IjAgMCA4MDAgNTAiIHN0eWxlPSJlbmFibGUtYmFja2dyb3VuZDpuZXcgMCAwIDgwMCA1MDsiIHhtbDpzcGFjZT0icHJlc2VydmUiPg0KCTxzdHlsZSB0eXBlPSJ0ZXh0L2NzcyI+DQoJCS5zdDB7ZmlsbDojQ0MwMDAwO30NCgk8L3N0eWxlPg0KCTxnIGlkPSJZMkJjMjcudGlmIj4NCgkJPGc+DQoJCQk8cGF0aCBjbGFzcz0ic3QwIiBkPSJNNDMwLjksNDkuMmMtMSwwLTIsMC0zLDBjLTAuMS0wLjMtMC4yLTAuOC0wLjQtMC44Yy0xLjgtMC40LTQtMC4zLTUuNC0xLjNjLTEuOC0xLjQtNC4zLDAuMS01LjgtMS45Yy00LjMtMS04LjUtMi4zLTEyLjgtMi45Yy0zLjQtMC41LTYuOS0wLjEtMTAuMy0wLjFjLTAuMywwLjgtMC41LDEuNC0wLjcsMmMtMC41LTAuMy0wLjktMC42LTEuNC0xYy0wLjIsMS4yLTAuMywyLjEtMC42LDMuN2MtMS0xLjMtMS41LTIuMS0xLjktMi42Yy0yLjgsMC01LjMtMC41LTcuNCwwLjFjLTIuMiwwLjctMy43LDAuOC01LjktMC4xYy0yLjItMC45LTIuOS0yLjYtNC00Yy0yLjUsMS4yLTUuMSwxLjEtNy41LDAuMmMtMS4yLTAuNS0yLTAuNi0zLjEsMC4xYy0xLjIsMC43LTIuNiwxLTMuOSwxLjRjLTAuMiwwLjEtMC42LTAuMi0wLjgtMC4zYy0xLjItMS4zLDIuNC0yLjMsMC0zLjdjLTIuNiwxLjYtNS4yLDMuMy04LDVjLTAuOCwwLTEuOSwwLjMtMi43LTAuMWMtMi40LTEuMS00LjgtMi4zLTYuOS0zLjljLTEuOS0xLjUtMy45LTIuMi02LjItMmMtMSwwLjEtMiwwLTIuOCwwYy0wLjgtMS4xLTEuNC0yLTIuNy0zLjljMCwyLjMsMCwzLjYsMCw0LjljLTMuNywwLjgtNywxLjYtMTAuMywyLjNjLTEuNC0xLjgtMi42LTMuMi0zLjktNC45Yy0wLjQsMC44LTAuNiwxLjItMC43LDEuNmMtMC44LDMuMi0xLDMuMS00LjIsMi4zYy0yLjktMC43LTUuNC0yLjQtOC40LTMuNmMtMS42LDItMy4yLDQtNS4yLDYuNWMtMy44LTIuMi03LjgsMi0xMS45LDBjLTAuNCwwLjMtMC44LDAuNS0xLjIsMC44Yy0xLjQtMC45LTIuNy0xLjgtMy44LTIuNWMtMC44LTIuNy0xLjYtNS4yLTIuNC04LjJjLTEuMiwxLjMtMS45LDIuMi0zLDMuNGMwLDEsMCwyLjUsMCwzLjljLTUuMSwwLjYtOS45LDIuMS0xNS4xLDAuOWMwLTEsMC0xLjcsMC0yLjljLTEuMSwwLjUtMS45LDAuOS0yLjcsMS4zYy0xLjYtMC42LTMuMS0xLjItNC44LTEuOWMtMC42LDAuOC0xLjIsMS44LTEuOSwyLjhjLTAuNC0wLjktMC44LTEuNy0xLjItMi40YzAuMi0wLjQsMC40LTAuOSwxLjEtMi4yYy0zLDEuNS01LDIuNS03LjEsMy42Yy0xLTMtMy40LTQuNS02LTUuN2MtMC41LDAuNi0xLjEsMS4xLTEuNSwxLjZjMC41LDAuOSwwLjgsMS41LDEuMSwyLjJjLTAuOCwwLTEuMSwwLTEuNywwYy0wLjItMS0wLjQtMi0wLjctMy41Yy0xLjMsMC45LTIuMywxLjYtMy4zLDIuM2MtMC4yLTAuNi0wLjUtMS4yLTAuOC0yYy0xLjEsMS41LTIuMSwyLjktMyw0LjJjLTUuMywwLjQtNS45LTUtOS4xLTYuOWMtMC43LDEtMS40LDItMiwzYy0xLjgtMC40LTMuMy0wLjgtNC44LTEuMWMtMC4yLDAtMC40LDAuMy0wLjYsMC41YzAuMywwLjMsMC42LDAuNiwxLDFjLTAuOCwwLjYtMS42LDEuMS0yLjUsMS43Yy0wLjUtMS0wLjgtMS42LTEuMi0yLjVjLTEuNSwwLjgtMi44LDEuNi0zLjgsMi4yYy0wLjcsMS43LTEuMiwyLjktMS42LDQuMWMtMS40LTEuNy0yLjYtMy4yLTQuMS01YzAtMC40LDAtMS4yLDAtMS45Yy0xLjcsMC0zLjEsMC0zLjksMGMtMy4xLDEuOS01LjYsMy40LTguMiw1LjFjLTAuNC0wLjgtMC43LTEuNS0xLjEtMi4yYy0wLjYsMC0xLjMsMC0yLjEsMGMtMC42LDAuNi0xLjMsMS4zLTIsMS45Yy0wLjUtMC40LTEtMC43LTEuOC0xLjNjLTEsMS40LTEuOSwyLjctMi44LDMuOWMtMC4xLDAuMi0wLjQsMC4xLTAuNywwLjJjLTAuMi0xLTAuNC0xLjktMC42LTMuMmMtMC41LDEtMC44LDEuNy0xLjUsMy4zYzAtMi4yLDAtMy40LDAtMy41Yy0xLjktMS45LTMuMS0zLjEtNC4zLTQuM2MtMy41LDEuMS0zLDUuNC00LjgsNy42Yy00LjgsMC41LTkuMywwLjktMTMuOCwxLjRjLTAuMS0xLjEtMC4yLTEuOS0wLjMtMi45Yy0xLjUsMC0yLjksMC00LjIsMGMtMS40LDAuNy0yLjgsMS4zLTQuMiwyYy0wLjMtMC45LTAuNi0xLjQtMC45LTIuM2MtNi43LDAuNi0xMi41LDQuNC0xOSw2LjNjLTAuOS0xLjItMS45LTIuMy0yLjYtMy4zYy0zLDEuOC01LjYsMy4xLTguNywxLjJjLTAuNSwxLTEuMSwxLjktMS42LDIuN2MtMi43LDAuOC0zLjMtMS4yLTQtMi43Yy0yLjIsMC40LTQuMiwwLjctNS45LDFjLTAuOS0wLjktMS41LTEuNS0yLjEtMi4xYy0xLjIsMC42LTUuOSwxLjEtNi44LDEuMmMtMi41LDAuMi00LjksMC42LTguMSwxYy0wLjIsMC40LTAuNywxLjMtMS4xLDJjLTItMC42LTMuNS0xLjEtNS4zLTEuNmMtMC42LDAuOC0xLjEsMS42LTIuMSwyLjljLTAuNy0xLjktMS4yLTMuMi0xLjctNC44Yy0xLDEuMi0xLjgsMi40LTIuMywzYy0xLjgsMC0zLDAtNCwwYy0wLjEtMS0wLjEtMS44LTAuMi0yLjNjLTIsMC4zLTQuMSwwLTUuNSwwLjljLTIuMywxLjMtNC44LDEuMS02LjcsMC41Yy0yLjMtMC44LTQuNi0xLjMtNi41LTAuM2MtMi4xLDEuMS00LjctMC41LTYuNCwxLjVjMCwwLjEtMC41LTAuMy0xLTAuNWMwLjQtMSwwLjktMS45LDEuMy0yLjljLTAuOS0wLjctMS42LTEuMi0yLjgtMi4xYy0xLjYsMy4xLTMsNS44LTQuNCw4LjVjLTEsMC0yLDAtMywwYy0wLjEtMC4zLTAuMi0wLjgtMC40LTAuOGMtMS44LTAuNC00LTAuMy01LjQtMS4zYy0xLjgtMS4zLTQuMywwLTUuOC0xLjlDMTAuOSw0NC4xLDUuNiw0Mi45LDAsNDEuN2MwLTguMSwwLTE2LjYsMC0yNS4yYzEtMC45LDIuMy0xLjcsMS44LTMuOGMtMC42LTAuNy0wLjYtMS41LTEuNS0yLjZDMS45LDguMSwyLjYsNiw0LjQsMy44YzEuMywwLjYsMi41LDEuMSwzLjcsMS42QzcuNSw4LDcuOCwxMC4yLDkuMywxMi4yYzAuNiwwLDEuMywwLDIuNCwwYzAuNy0wLjgsMS42LTIsMi43LTMuNGMwLjQsMS4xLDAuNiwxLjcsMC44LDIuMmMyLjYsMCw1LjEsMCw3LjksMGMwLTEuNCwwLTIuNSwwLTMuNWMxLTAuNCwxLjgtMC43LDIuOC0xLjJjMi4yLDEuOSw0LjYsMy45LDYuNyw1LjhjMS4yLDAsMi4xLDAsMi41LDBjMS4zLTEuNiwyLjMtMi43LDMuMy0zLjljMC41LDAuOSwwLjksMS42LDEuNiwyLjZjMS0xLjUsMS42LTIuNSwyLjMtMy41YzIuOSwwLDMtMC4xLDUuNSwxLjJjNC4xLDIuMiw4LjYsMi40LDEyLjcsMS4zYzMuMi0wLjgsNi4xLTAuMyw5LjItMC42YzMuMi0wLjQsNi4zLDAuMiw5LjQsMS41YzIuNywxLjEsNS41LDEsNy43LTAuOWMyLjctMi4zLDUuNC00LjQsOC42LTUuM2MxLjIsMC40LDIuMywwLjcsNCwxLjJjMC42LDEuNiwxLjQsMy40LDIuMiw1LjVjMC42LTEsMS4zLTIsMS43LTIuN2MxLjUtMC41LDIuOS0wLjksNC4xLTEuM2MwLjYsMS40LDEuMiwyLjcsMiw0LjRjMi42LTYuMiw4LTYuOSwxMy4yLTguNWMyLjEsMy40LDQuMiw2LjksNi42LDEwLjdjMS0xLjksMS42LTMuMywyLjMtNC42YzAuNywwLDEuNCwwLDIsMGMtMC4zLTAuMy0wLjYtMC42LTAuOS0xYzAuOC0wLjEsMS43LTAuMywyLjUtMC40Yy0wLjEtMC4yLTAuMy0wLjQtMC40LTAuNWMtMS41LDAtMi45LDAtNCwwYy0wLjgtMC43LTEuMy0xLjEtMS40LTEuMmMwLjQtMS44LDAuNy0zLjMsMS00LjdjMC45LDAsMS43LDAsMi40LDBjMC4yLDAuNywwLjQsMS4zLDAuNSwxLjZjMi4xLDAuNiwzLjksMS4xLDUuNSwxLjZjMC4yLDAuNywwLjUsMS4yLDAuNywxLjhjMS4yLTAuNSwyLjQtMC43LDMuMi0xLjRjMS40LTEuMiwyLjUtMi42LDMuOS00LjJjMC42LDIuNCwxLjEsNC4zLDEuNiw2LjNjLTIuNCwwLjEtNC4zLDAuMi02LjMsMC40YzAuNiwwLjcsMC45LDEsMS4xLDEuNWMwLjIsMC40LDAuMiwwLjksMC4zLDEuM2MxLjYtMC4xLDMsMC40LDQuMy0wLjljMC43LTAuNywyLTAuOCwzLTFjMC40LTAuMSwwLjksMC4yLDEuMiwwLjJjMC4yLDEuMSwwLjMsMS45LDAuNiwzLjRjMS4zLTEuMSwyLjItMS44LDMuMy0yLjdjMC44LDEuMSwxLjcsMi4yLDIuMSwyLjhjMy40LDEsMy44LTEuMyw0LjktMy40YzAuOSwxLjMsMS40LDIsMi4xLDMuMWMxLTAuOSwxLjgtMS43LDIuNi0yLjRjMC4zLDAuNywwLjcsMS40LDEsMi4xYzEuNC0wLjQsMi41LTEsMi40LTIuNmMxLjYsMC4xLDEuOC0xLjUsMi42LTIuN2MwLjQsMS4xLDAuNiwxLjcsMC43LDJjMi4xLTEuMiw0LjEtMi40LDYuMi0zLjdjMC4zLDAuMywwLjcsMC42LDEuMiwxYzAuNy0xLDEuMy0yLDEuOS0zYzEuNywwLDMuMywwLDUuMiwwYzAuNSwwLjksMS4xLDEuOCwxLjYsMi42YzUtMS42LDkuOC0wLjUsMTQuNSwxLjdjMC41LDEuNSwxLjEsMywxLjgsNS4yYzEuNy0zLjYsMy4yLTYuNiw0LjYtOS41YzIsMS42LDQsMC42LDUuOSwxYzIsMC40LDMuOSwwLjgsNiwxLjNjMCwxLjQsMCwyLjUsMCwzLjljMS41LTEuMSwyLjgtMiw0LTIuOWMwLjQtMC4yLDAuOS0wLjIsMS4yLTAuM2MwLjYsMS4xLDEuMiwyLDEuOCwzYzEuOSwwLDQsMC42LDUuNS0wLjFjMi45LTEuMyw1LjgtMC42LDktMWMwLjQsMC41LDAuOSwxLjIsMS41LDEuN2MwLjcsMC42LDEuNSwxLDIuOCwxLjljMC0yLjYsMC00LjUsMC02LjVjMS44LDAsMy4zLDAsNC41LDBjMi44LDEuNCwwLjgsNC4xLDIuMiw2LjJjMS44LTAuOCwzLjYtMS42LDUuMi0yLjNjMC4yLTEuNCwwLjQtMi4yLDAuNS0yLjljMy42LDAuNiw2LjgsMS40LDEwLjEsMS43YzIuMSwwLjIsNC4xLDAuMyw1LjgsMS43YzEuMiwxLDIuNiwxLjYsNC4xLDIuNWM1LjgtMS44LDEwLjYtNi43LDE2LjktNi4xYzEuOCwxLjMsMy4yLDIuMiw0LjYsMy4zYzEuNCwxLjEsMi42LDIuMyw0LjQsMy44YzAsMC4yLDAsMSwwLDEuOWMxLjgtMC44LDIuNC0yLjcsNC4zLTMuMWMxLjYtMC4zLDIuOS0xLjgsNC41LTIuOWMxLjIsMC4xLDIuNywwLjIsNC4zLDAuM2MtMC41LDEuMS0wLjgsMS45LTEuMywzLjFjMi0wLjksMy40LTEuNSw0LjctMi4xYzAuMywwLjgsMC41LDEuMywwLjgsMmMwLjktMC40LDEuNS0wLjcsMi4yLTEuMWMwLjIsMC42LDAuNCwxLjIsMC43LDEuOWMxLjgtMC4zLDMuNywwLjQsNS4zLTAuOGMwLjMsMC4zLDAuNiwwLjUsMC45LDAuOGMwLjctMSwxLjQtMi4xLDIuMS0zLjFjMC4yLDAsMC40LTAuMSwwLjUsMGMwLjUsMC4zLDEuMSwwLjcsMSwwLjZjMi45LTAuMyw1LjItMC41LDcuNS0wLjhjMC4yLDEuMywwLjQsMi4yLDAuNiwzLjRjMy01LjgsMTAuNS01LjksMTMuOC0zLjZjMC44LDEuMiwxLjUsMi4zLDIuMSwzLjFjMS41LDAsMi42LDAsMy44LDBjLTAuNy0xLjMtMS4zLTIuMy0xLjktMy40YzEuMS0wLjUsMi4yLTEuMSwzLjYtMS43YzAuMywxLjMsMC41LDIuMywwLjYsMi45YzAuOSwwLjUsMS40LDAuNywyLDFjLTAuNiwxLjEtMSwxLjktMS41LDNjMS40LDAuOSwyLjcsMS42LDQuMSwyLjRjMC43LTEuMSwxLjItMiwxLjgtMi45YzAuMiwxLjYsMCwzLjYtMC41LDQuOWMtMC4xLDAuMiwwLjIsMC42LDAuMywwLjljMC4xLDAuMSwwLjMsMC4yLDAuNCwwLjJjMC4zLDAsMC42LTAuMSwwLjktMC4yYzAuNi0yLjksMC42LTIuOSwzLjMtNC41Yy0wLjQtMS0wLjctMS45LTEuMy0zLjNjMS4xLDAsMS43LTAuMSwyLjQsMGMwLjYsMC4xLDEuMiwwLjMsMS44LDAuNGM0LjgsMC44LDkuNCw0LDE0LjcsMS4yYzEsMS4yLDEuOSwyLjQsMi43LDMuM2MyLjYsMC4yLDMuOS0wLjcsMy43LTMuM2MtMC42LTAuOC0xLjQtMS43LTIuMy0yLjhjMS43LTIuMiwzLjMtNC4xLDUtNi4yYzEuMywwLjYsMi4zLDEsMi44LDEuM2MwLjcsMi44LDEuMiw1LDEuNyw3YzMuMSwwLjksMy43LTIsNS42LTIuN2MwLjMsMC43LDAuNSwxLjMsMC42LDEuN2MyLjYsMCw1LjEsMCw3LjcsMGMwLTEuMywwLTIuNCwwLTMuNGMxLTAuNSwxLjgtMC45LDMtMS41YzIuMSwxLjksNC40LDQsNi42LDZjMSwwLDIsMCwyLjYsMGMxLjItMS41LDIuMi0yLjcsMy4xLTMuOWMwLjgsMC45LDEuMywxLjUsMS45LDIuMmMwLjktMS40LDEuNS0yLjQsMi4zLTMuN2MxLjgsMC42LDMuNiwwLjgsNSwxLjZjNC4xLDIuNCw4LjUsMi4yLDEyLjgsMS42YzYuNi0wLjksMTIuNS0xLjQsMTcuMiwwLjJjMi4zLDAuOCw0LjYsMS4yLDYuNiwwLjljNC0yLjUsNy42LTQuOCwxMC42LTYuOGMyLDAuNiwzLjIsMC45LDQuNSwxLjNjMC43LDEuOCwxLjUsMy42LDIuMyw1LjZjMC43LTEuMSwxLjItMiwxLjgtMi45YzEuNC0wLjQsMi44LTAuOSw0LjEtMS4yYzAuNiwxLjUsMS4xLDIuOCwxLjgsNC41YzIuNy02LjMsOC4yLTcuMSwxMy41LTguNWMyLDMuNCw0LDYuOCw2LjQsMTAuN2MwLjktMS45LDEuNi0zLjMsMi4xLTQuM2MxLjQtMC42LDIuNi0xLjIsNC44LTIuMWMtMy0wLjgtNS41LDAuNi02LjctMS40YzAuNC0xLjgsMC43LTMuMywxLTQuOWMwLjgsMCwxLjYsMCwyLjUsMGMwLjEsMC41LDAuMiwxLDAuMywxLjZjMS44LDAuNSwzLjgsMS4xLDUuNywxLjZjMC4zLDAuNiwwLjUsMS4zLDEsMi4zYzIuNi0yLDQuOC0zLjcsNy01LjRjMC41LDEuOSwwLjksMy43LDEuNSw1LjljLTIuMywwLTQuMywwLTYuMiwwYzAuNSwxLjEsMC45LDEuOSwxLjMsMi44YzIuNCwwLjYsNC4zLTAuMyw2LjEtMS43YzAuNS0wLjQsMS41LTAuMSwyLjMtMC4xYzAuMiwxLjIsMC40LDIuMSwwLjcsMy40YzEuMy0wLjksMi4yLTEuNiwzLjctMi43YzAuOSwxLDEuOSwyLjEsMywzLjNjMS45LDAuMiwyLjctMS4xLDMuMS0yLjdjMC0wLjIsMC42LTAuMiwxLjEtMC4zYzAuMiwwLjMsMC40LDAuNiwwLjcsMWMwLjMsMC40LDAuNiwwLjksMS40LDIuMWMwLjktMS4zLDEuNC0yLjEsMi0zYzAsMCwwLjIsMC4xLDAuMywwLjJjMC4yLDAuNiwwLjQsMS4yLDAuNiwxLjhjMS43LTAuOSwzLjctMi43LDUuMy00LjljMC4yLDAuNiwwLjUsMS4xLDAuNiwxLjZjMi4xLTEuMiw0LjItMi40LDYuMi0zLjdjMC40LDAuMywwLjcsMC42LDEuMiwxYzAuNi0xLjEsMS4yLTIsMS43LTIuOWMxLjgsMCwzLjYsMCw1LjQsMGMwLjYsMSwxLjEsMS45LDEuNCwyLjNjNS4yLTEsMTAtMC42LDE0LjcsMi4xYzAuNSwxLjMsMSwyLjksMS43LDUuMWMxLjctMy41LDMuMS02LjUsNC42LTkuNmMwLjQsMC4zLDAuNiwwLjcsMC44LDAuN2MyLjQsMC4yLDQuOSwwLjQsNi44LDAuNWMxLjcsMC41LDIuOCwwLjksNCwxLjNjMC4xLDEuMiwwLjMsMi40LDAuNCwzLjdjMS45LTEuMiwzLjQtMi4zLDUtMy4zYzAuOCwxLjMsMS41LDIuMywyLjIsMy40YzQuOC0wLjUsOS41LTEsMTMuNy0xLjRjMS43LDEuNCwyLjksMi41LDQuNyw0LjFjMC4xLTIuNCwwLjEtNCwwLjItNS42YzAtMC40LDAuMi0wLjksMC40LTEuM2MxLjUsMCwyLjgsMCw0LjEsMGMwLjUsMC41LDEsMSwxLjYsMS42YzAsMS4zLDAsMi43LDAsNC4yYzIuNSwwLjYsNC4xLTAuNiw1LjctMi4xYzAuMi0wLjksMC4zLTEuOCwwLjUtMi44YzQuNSwxLjIsOC44LDIuNCwxMy4yLDJjMi4zLDEuNCw0LjQsMi43LDcsNC4yYzIuMy0xLjEsNS0yLjQsNy42LTMuN2MzLTEuNSw2LTIuOSw5LjQtMi41YzIuOSwyLjIsNS43LDQuNSw4LjUsNi43YzAuMSwwLjgsMC4yLDEuNSwwLjMsMmMyLjktMiw1LjctMy44LDguMy01LjZjMS41LDAsMywwLDQuNiwwYy0wLjEsMC43LTAuMiwxLjEtMC40LDEuNmMtMC4xLDAuMy0wLjQsMC42LTEuNCwxLjljMi42LTEuMiw0LTEuOCw1LjQtMi41YzAuMiwwLjcsMC40LDEuMywwLjcsMi4xYzAuOC0wLjUsMS41LTAuOCwyLjItMS4yYzAuMiwwLjYsMC40LDEuMSwwLjYsMS43YzIuMiwxLjEsNC4zLTEsNi42LDBjMC42LTEsMS4zLTIsMi0zYzAuOSwwLjUsMS42LDAuOSwyLjIsMS4zYzIuMy0xLjYsNC42LTEuMSw3LjEtMC45YzAsMS4xLDAsMS45LDAsMi43YzEuMi0zLDMuNi0zLjcsNi40LTMuOWMyLjctMi43LDUsMC42LDcuMywwLjJjMC45LDEuNSwxLjcsMi43LDIuMywzLjdjMS40LDAsMi41LDAsMy43LDBjLTAuNi0xLjMtMS4yLTIuNC0xLjgtMy42YzEuMy0wLjUsMi40LTEsMy42LTEuNWMwLjIsMS4zLDAuMywyLjIsMC41LDIuOWMwLjgsMC4zLDEuMywwLjUsMi4xLDAuOGMtMC41LDEuMS0wLjksMS45LTEuNSwzYzEuMywwLjksMi42LDEuNywzLjksMi41YzAuNy0xLDEuMy0yLDEuOS0yLjljMC4yLDAuMSwwLjQsMC4yLDAuNiwwLjNjLTAuMywxLjgtMC42LDMuNi0xLDUuNWMwLjUsMC4xLDAuOSwwLjEsMS40LDAuMmMwLjQtMS4xLDAuNS0yLjMsMS4xLTMuMWMwLjYtMC44LDEuNi0xLjIsMi41LTEuN2MtMC41LTEuMS0wLjktMS45LTEuMy0yLjljMy4xLTEsNS41LDAuNyw4LjEsMS4xYzEuOCwwLjMsMy41LDEuNCw1LjMsMS41YzEuNywwLjEsMy40LTAuNiw1LjEtMC45YzEuNywwLjgsMi4yLDMuNCw0LjcsM2MwLDguNywwLDE3LjMsMCwyNmMtMi4zLDAtNC42LDAtNi43LDBjLTAuMywwLjktMC41LDEuNC0wLjcsMmMtMC41LTAuNC0wLjgtMC43LTEuNC0xLjFjLTAuMiwxLjEtMC4zLDItMC40LDIuN2MtMC42LTAuNi0xLjMtMS4zLTEuOC0xLjhjLTMsMC4yLTUuNSwwLTcuOCwwLjVjLTUuMSwxLjItNy4xLDAuNS05LjUtNC4xYy0yLjcsMS01LjIsMS4xLTcuOSwwLjFjLTAuNy0wLjMtMS42LTAuNS0yLjMtMC4zYy0xLjUsMC41LTIuOCwxLjMtNC4yLDEuOWMtMC4zLDAuMS0wLjktMC4yLTEuNC0wLjNjMC40LTEuMiwwLjgtMi4zLDEuNS00LjRjLTMuNywyLjMtNi41LDMuOS05LjYsNS45Yy00LjctMC40LTguMy0zLjktMTIuOC02LjJjLTEuOCwwLTMuOCwwLTUuMywwYy0wLjgtMS4xLTEuNS0yLTIuNy0zLjZjMCwyLjEsMCwzLjIsMCw0LjNjLTMuOCwxLjYtNy42LDIuNC0xMC44LDIuM2MtMS4xLTEuMy0yLjMtMi43LTMuNi00LjNjLTEsMS44LTAuNCw0LjItMy40LDQuNWMtMi45LTEuMi02LjMtMi43LTkuOS00LjJjLTEuNiwyLTMuMiw0LTUsNi4zYy00LTEuNS04LDEuOC0xMi4xLDAuMmMtMC41LDAuMy0wLjksMC41LTEuMywwLjdjLTEuNC0xLTIuNy0xLjgtMy42LTIuNWMtMC45LTIuOC0xLjctNS4yLTIuNS03LjljLTEuMiwxLjItMiwyLTMsM2MwLDEuMywwLDIuOCwwLDQuMWMtNSwwLjUtOS43LDItMTQuNiwwLjljLTAuMi0wLjktMC4zLTEuOC0wLjYtM2MtMS4xLDAuNS0xLjksMC45LTIuNiwxLjNjLTEuNy0wLjYtMy4yLTEuMi00LjktMS44Yy0wLjUsMC45LTEuMSwxLjgtMS43LDIuOGMtMC40LTAuOS0wLjktMS44LTEuMi0yLjRjMC4yLTAuNywwLjMtMS4xLDAuNy0yLjFjLTIuNywxLjQtNC43LDIuNC02LjcsMy40Yy0xLjgtMy4zLTQuOC02LjEtNi4xLTUuNmMtMC40LDAuNC0wLjksMC45LTEuMywxLjVjMC4zLDAuNywwLjYsMS4zLDEuMSwyLjNjLTAuOC0wLjEtMS4zLTAuMS0xLjgtMC4xYy0wLjItMS4yLTAuMy0yLTAuNi0zLjVjLTEuNCwxLjEtMi4zLDEuOC0zLjMsMi41Yy0wLjMtMC44LTAuNS0xLjMtMC44LTIuMmMtMS4xLDEuNi0yLjEsMi45LTMuMSw0LjRjLTIuMy0wLjgtNC43LTAuOC01LjYtMy44Yy0wLjUtMS40LTIuMS0yLjMtMy4xLTMuNGMtMC44LDEuMS0xLjUsMi4xLTIuMiwzLjFjLTEuOS0wLjUtMy41LTAuOS01LjUtMS40YzAuNSwxLDAuNywxLjQsMSwyYy0wLjgsMC41LTEuNiwwLjktMi40LDEuM2MtMC40LTEtMC43LTEuNi0xLjEtMi40Yy0xLjUsMC44LTIuNywxLjQtMy44LDJjLTAuNywxLjYtMS4yLDMtMS44LDQuM2MtMS40LTEuOC0yLjYtMy4zLTMuOC00LjhjLTAuMS0wLjctMC4xLTEuNS0wLjItMi4xYy0xLjgsMC0zLjMsMC00LDBjLTMuMSwxLjktNS42LDMuNC04LjMsNWMtMC40LTAuOC0wLjctMS41LTEuMy0yLjZjLTEuNCwwLjctMi43LDEuNC00LjEsMi4xYy0wLjMtMC4yLTAuOS0wLjUtMS42LTFjLTEsMS40LTEuOSwyLjctMi44LDMuOWMtMC4xLDAuMS0wLjQsMC4xLTAuNywwLjFjLTAuMi0xLTAuMy0xLjgtMC41LTMuMWMtMC41LDEuMS0wLjgsMS43LTEuNiwzLjNjMC0yLjIsMC0zLjUsMC00LjdjLTAuMywwLjItMC42LDAuMy0wLjgsMC41Yy0xLjEtMS4yLTIuMy0yLjMtMy42LTMuNmMtMy4zLDEuMi0yLjksNS40LTQuNyw3LjZjLTQuOSwwLjUtOS4zLDAuOS0xMy44LDEuNGMtMC4xLTEuMi0wLjItMi0wLjMtMi45Yy0xLjUsMC0yLjksMC00LjIsMGMtMS41LDAuNy0yLjksMS4zLTQuMiwyYy0wLjMtMC45LTAuNi0xLjUtMC45LTIuNGMtNi43LDEtMTIuNSw0LjQtMTkuMSw2LjZjLTAuOS0xLjItMS45LTIuNC0yLjYtMy40Yy0yLjksMS45LTUuNSwyLjktOC43LDEuMmMtMC41LDAuOS0xLjEsMS45LTEuNiwyLjhjLTAuNywwLTEuMywwLTIuMiwwYy0wLjYtMC45LTEuMy0yLTEuOC0yLjhjLTIuMSwwLjMtNC4xLDAuNy01LjgsMC45Yy0wLjktMC45LTEuNS0xLjUtMi4xLTIuMWMtMS4zLDAuNi01LjgsMS4xLTYuOCwxLjJjLTIuNSwwLjItNC45LDAuNi04LjEsMWMtMC4yLDAuNC0wLjYsMS4zLTEsMmMtMi0wLjYtMy41LTEuMS01LjMtMS42Yy0wLjYsMC44LTEuMSwxLjYtMiwzYy0wLjctMi0xLjItMy4zLTEuNy00LjdjLTEsMS4xLTEuOSwyLjItMi40LDIuOGMtMS45LDAtMi45LDAtNCwwYy0wLjEtMS0wLjEtMS44LTAuMi0yLjRjLTIsMC4zLTQuMSwwLTUuNiwwLjljLTIuMywxLjMtNC44LDEuMS02LjcsMC41Yy0yLjMtMC44LTQuNS0xLjMtNi41LTAuM2MtMi4xLDEuMS00LjctMC41LTYuNCwxLjVjMCwwLjEtMC41LTAuMy0xLTAuNWMwLjQtMC45LDAuOS0xLjksMS4zLTIuOWMtMC45LTAuNy0xLjYtMS4yLTIuOC0yLjFDNDMzLjgsNDMuOCw0MzIuNCw0Ni41LDQzMC45LDQ5LjJ6Ii8+DQoJCTwvZz4NCgk8L2c+DQo8L3N2Zz4=) center repeat-x;
+    background-size: auto 0.5em;
+    color: rgba(0,0,0,0.5);
+    text-decoration: none;
+}
+
+.open-book sup {
+    color: #cc0000;
+    font-family: 'Rock Salt', cursive;
+    left: 0;
+    margin-top: -1em!important;
+    max-width: 100%!important;
+    position: absolute;
+    text-align: center;
+    width: 100%;
+}
+
+.open-book mark {
+    background: linear-gradient(to bottom, rgba(222,255,0,1) 0%,rgba(222,255,0,0.5) 60%,rgba(222,255,0,1) 100%);
+}
+
+.open-book mark.pink {
+    background: linear-gradient(to bottom, rgba(255,69,190,1) 0%,rgba(255,107,203,0.5) 60%,rgba(255,107,203,1) 100%);
+}
+
+.open-book mark.blue {
+    background: linear-gradient(to bottom, rgba(73,179,255,1) 0%,rgba(107,193,255,0.5) 60%,rgba(107,193,255,1) 100%);
+}
+
+.open-book mark.green {
+    background: linear-gradient(to bottom, rgba(67,226,15,1) 0%,rgba(39,229,54,0.5) 60%,rgba(39,229,54,1) 100%);
+}
+
+.open-book mark.orange {
+    background: linear-gradient(to bottom, rgba(255,134,9,1) 0%,rgba(255,177,34,0.5) 60%,rgba(255,177,34,1) 100%);
+}
+
+.open-book hr {
+    background-color: #000;
+    border: 0;
+    height: 2px;
+    margin: 1em 0;
+}
+
+.open-book dl {
+    border: solid 0 #ccc;
+    border-width: 0.0625em 0;
+    break-inside: avoid-column;
+    margin: 1em auto;
+    padding: 1em 0;
+}
+
+
+
+/*** MEDIA QUERIES ***/
+@media only screen and ( min-width: 50em ) {
+
+    .open-book {
+        margin: 1em;
+        position: relative;
+    }
+
+    .open-book:before {
+        background-color: #8B4513;
+        border-radius: 0.25em;
+        bottom: -1em;
+        content: '';
+        left: -1em;
+        position: absolute;
+        right: -1em;
+        top: -1em;
+        z-index: -1;
+    }
+
+    .open-book:after {
+        background: linear-gradient(to right, transparent 0%,rgba(0,0,0,0.2) 46%,rgba(0,0,0,0.5) 49%,rgba(0,0,0,0.6) 50%,rgba(0,0,0,0.5) 51%,rgba(0,0,0,0.2) 52%,transparent 100%);
+        bottom: -1em;
+        content: '';
+        left: 50%;
+        position: absolute;
+        top: -1em;
+        transform: translate(-50%,0);
+        width: 4em;
+        z-index: 1;
+    }
+
+    .open-book > * {
+        column-count: 2;
+        column-gap: 6em;
+        position: relative;
+        z-index: 1;
+    }
+
+    /* Header/Footer */
+    .open-book header:before,
+    .open-book header:after,
+    .open-book footer:before,
+    .open-book footer:after {
+        background: #fff;
+        border-radius: 25%;
+        content: '';
+        height: 2em;
+        position: absolute;
+        z-index: -1;
+        width: calc(50% + 2em);
+    }
+
+    .open-book header:before,
+    .open-book footer:before,
+    .open-book footer:after {
+        border-top-left-radius: 0;
+    }
+
+    .open-book header:after,
+    .open-book footer:before,
+    .open-book footer:after {
+        border-top-right-radius: 0;
+    }
+
+    .open-book header:before,
+    .open-book header:after,
+    .open-book footer:after {
+        border-bottom-right-radius: 0;
+    }
+
+    .open-book header:before,
+    .open-book header:after,
+    .open-book footer:before {
+        border-bottom-left-radius: 0;
+    }
+
+    .open-book header:before,
+    .open-book header:after {
+        top: -2.65em;
+    }
+
+    .open-book header:before,
+    .open-book footer:before {
+        right: 50%;
+    }
+
+    .open-book header:before {
+        transform: rotate(-2deg);
+    }
+
+    .open-book header:after,
+    .open-book footer:after {
+        left: 50%;
+    }
+
+    .open-book header:after {
+        transform: rotate(2deg);
+    }
+
+    .open-book footer:before,
+    .open-book footer:after {
+        bottom: -2.65em;
+    }
+
+    .open-book footer:before {
+        transform: rotate(2deg);
+    }
+
+    .open-book footer:after {
+        transform: rotate(-2deg);
+    }
+
+    .open-book header > *:last-child,
+    .open-book footer > *:last-child {
+        text-align: right;
+    }
+
+    .open-book footer #page-numbers {
+        display: block;
+    }
+
+    /* Chapter Title */
+    .open-book .chapter-title {
+        font-size: 3em;
+    }
+
+    .open-book .chapter-title:before,
+    .open-book .chapter-title:after {
+        height: 0.125em;
+    }
+
+    /* Body Copy */
+    .open-book article p {
+        text-indent: 3em;
+    }
+
+    .open-book article > ul,
+    .open-book article > ol {
+        padding-left: 4em;
+    }
+
+}
+
+/*** DILG History End***/
+
+/*** Attached Agencies Start ***/
+.services-box
+{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.service
+{
+  margin: 8px;
+}
+
+.flip-box {
+  background-color: transparent;
+  width: 400px;
+  height: 300px;
+  border: 1px solid #f1f1f1;  
+  border-radius: 10px;
+  perspective: 1000px;
+}
+
+.flip-box-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  text-align: center;
+  transition: transform 0.8s;
+  transform-style: preserve-3d;
+  
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.flip-box:hover .flip-box-inner {
+  transform: rotateY(180deg);
+}
+
+.flip-box-front, .flip-box-back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+  
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.flip-box-front {
+  background-color: #fff;
+  color: black;
+  border-radius: 10px;
+}
+
+.flip-box-front img
+{
+  height: 100px;
+  width: 100px;
+}
+
+.flip-box-back {
+  background-color: #ffffff;
+  color: #000;
+  transform: rotateY(180deg);
+  border-radius: 10px;
+  padding: 16px; 
+  text-align: justify;
+
+}
+/*** Attached Agencies End ***/
+/*** Footer Contact Us Start ***/
+.contact-us p {
+  color: #222222; /* customize here */
+}
+/*** Footer Contact Us End ***/
+/***about NCR Sync***/
+.about-section {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  padding: 50px;
+  background: none; /* removed gradient */
+  color: black; /* changed text color to black for visibility */
+  min-height: 100vh;
+}
+
+.about-image {
+  flex: 1 1 400px;
+  overflow: hidden;
+  position: relative;
+}
+
+.about-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: none; /* removed transition for hover */
+}
+
+/* removed image hover effect */
+/* .about-section:hover .about-image img { ... } deleted */
+
+.about-content {
+  flex: 1 1 400px;
+  padding: 40px;
+  background-color: transparent; /* removed yellow overlay */
+  border-left: none; /* removed accent border */
+  transition: none; /* removed hover transition */
+}
+
+/* removed hover effect on content */
+/* .about-section:hover .about-content { ... } deleted */
+
+.about-content h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #003366; /* simple dark blue heading */
+  transition: none;
+}
+
+/* removed hover color change */
+/* .about-section:hover .about-content h2 { ... } deleted */
+
+.about-content p {
+  line-height: 1.7;
+  color: #333; /* darker text for readability */
+}
+
+/* --- Responsive --- */
+@media (max-width: 900px) {
+  .about-section {
+    flex-direction: column;
+    padding: 30px;
+  }
+
+  .about-content {
+    border-left: none;
+    border-top: none;
+  }
+}
+/***about NCR Sync end***/
+
+
+/* Main container */
+.container1 {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 40px;
+  flex-wrap: nowrap; /* stay side by side */
+  width: 100%;
+  max-width: 1100px; /* smaller overall width */
+  margin: 0 auto;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+/* Map (left) */
+.container1 .left {
+  flex: 0 0 55%; /* smaller portion for map */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transform: scale(0.8); /* shrink map */
+  transform-origin: top center;
+}
+
+.distribution-map {
+  position: relative;
+  width: 90%;       /* control map width */
+  max-width: 450px; /* smaller image */
+  margin: 0 auto;
+}
+
+.distribution-map > img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Map points smaller */
+.distribution-map .map-point {
+  width: 14px;
+  height: 14px;
+  border: 3px solid rgb(176, 170, 5);
+}
+
+/* Text (right) */
+.container1 .right {
+  flex: 0 0 35%; /* smaller portion for text */
+  font-size: 11pt;
+  line-height: 1.4;
+  color: rgb(0, 0, 0);
+  text-align: justify;
+  transform: scale(0.9); /* slightly smaller text */
+  transform-origin: top center;
+  margin-right: 120px;
+}
+
+/* Force side-by-side on all screen sizes */
+@media (max-width: 992px) {
+  .container1 {
+    flex-wrap: nowrap;
+    gap: 20px;
+    transform: scale(0.85);
+  }
+
+  .container1 .left,
+  .container1 .right {
+    flex: 0 0 50%;
+  }
+
+  .distribution-map {
+    max-width: 400px;
+  }
+}
+
+
+
+        </style>
+    </head>
+
+    <body  >
+       <!-- Cards Start -->
+<div class="container-fluid fruite">
+    <div class="container">
+        <div class="tab-class nav nav-pills text-center" role="tablist">
+      <div class="nav-item">
+        <a class="nav-link active" data-bs-toggle="pill" href="#tab-1">
+          <i class="fa fa-info-circle"></i>
+          <span>About Us</span>
+        </a>
+      </div>
+      <div class="nav-item">
+        <a class="nav-link" data-bs-toggle="pill" href="#tab-2">
+          <img src="img/logo.png" alt="icon" style="width:90px; height:90px;">
+          <span style="margin-bottom: 35px;">About NCR Sync</span>
+        </a>
+      </div>
+      <div class="nav-item">
+        <a class="nav-link" data-bs-toggle="pill" href="#tab-3">
+          <i class="fas fa-landmark"></i>
+          <span>DILG Mandate</span>
+        </a>
+      </div>
+      <div class="nav-item">
+        <a class="nav-link" data-bs-toggle="pill" href="#tab-4">
+          <i class="fas fa-eye"></i>
+          <span>Mission & Vision</span>
+        </a>
+      </div>
+      <div class="nav-item">
+        <a class="nav-link" data-bs-toggle="pill" href="#tab-5">
+          <i class="fas fa-user-tie"></i>
+          <span>Key Officials</span>
+        </a>
+      </div>
+      <div class="nav-item">
+        <a class="nav-link" data-bs-toggle="pill" href="#tab-6">
+          <i class="fas fa-solid fa-sitemap"></i>
+          <span>Organizational Chart</span>
+        </a>
+      </div>
+       <div class="nav-item">
+        <a class="nav-link" data-bs-toggle="pill" href="#tab-7">
+          <i class="fas fa-clipboard-check"></i>
+          <span>Quality Policy</span>
+        </a>
+      </div>
+       <div class="nav-item">
+        <a class="nav-link" data-bs-toggle="pill" href="#tab-8">
+          <i class="fa fa-phone"></i>
+          <span>Attached Agencies</span>
+        </a>
+      </div>
+    </div>
+
+            <!-- Tab Contents -->
+            <div class="tab-content mt-4">
+                <div id="tab-1" class="tab-pane fade show active" style="margin-top: 100px;">
+                      <div class="container1">
+                        <div class="left">
+                            <link href='//fonts.googleapis.com/css?family=Roboto+Condensed:300,400,700' rel='stylesheet' type='text/css'>
+                            <link href='//fonts.googleapis.com/css?family=Roboto:100,300,400,700,900' rel='stylesheet' type='text/css'>
+
+                            <div class="distribution-map">
+                    
+                          <img src="img/ncrmap2.png" alt="NCR MAP" >
+                               
+                                <button class="map-point" style="top:23%;left:40%"> 
+                                    <div class="content">
+                                        <div class="centered-y">
+                                            <h2>Valenzuela</h2>
+                                            <p>The city was named after Dr. Pio Valenzuela (One of the leaders of the Katipunan)</p>
+                                        </div>
+                                    </div>
+                                </button>
+                                <button class="map-point" style="top:12%;left:56%">
+                                    <div class="content">
+                                        <div class="centered-y">
+                                            <h2>North Caloocan</h2>
+                                            <p>Third most populous city in the Philippines</p>
+                                        </div>
+                                    </div>
+                                </button>
+                                <button class="map-point" style="top:28%;left:25%">
+                                    <div class="content">
+                                        <div class="centered-y">
+                                            <h2>Navotas City</h2>
+                                            <p>Fishing Capital of the Philippines</p>
+                                        </div>
+                                    </div>
+                                </button>
+                                <button class="map-point" style="top:30%;left:32%">
+                                    <div class="content">
+                                        <div class="centered-y">
+                                            <h2>Malabon City</h2>
+                                            <p>First City in the Philippines to have a steam-powered streetcar</p>
+                                        </div>
+                                    </div>
+                                </button>
+                                <button class="map-point" style="top:34%;left:40%">
+                                    <div class="content">
+                                        <div class="centered-y">
+                                            <h2>South Caloocan</h2>
+                                            <p>Has the largest barangay in the Philippines (Bagong Silang)</p>
+                                        </div>
+                                    </div>
+                                </button>
+                                <button class="map-point" style="top:30%;left:60%">
+                                    <div class="content">
+                                        <div class="centered-y">
+                                            <h2>Quezon City</h2>
+                                            <p>National Capital of the Philippines From 1948 to 1976</p>
+                                        </div>
+                                    </div>
+                                </button>
+                                  <button class="map-point" style="top:44%;left:40%">
+                                    <div class="content">
+                                        <div class="centered-y">
+                                            <h2>Manila City</h2>
+                                            <p>Has the most barangays among all the cities in the Philippines</p>
+                                        </div>
+                                    </div>
+                                </button>
+                                  <button class="map-point" style="top:43.8%;left:54%">
+                                    <div class="content">
+                                        <div class="centered-y">
+                                            <h2>San Juan City</h2>
+                                            <p>Smallest City in Metro Manila, in terms of land area, but it's densely populated</p>
+                                        </div>
+                                    </div>
+                                </button>
+                                  <button class="map-point" style="top:34%;left:75%">
+                                    <div class="content">
+                                        <div class="centered-y">
+                                            <h2>Marikina City</h2>
+                                            <p>Shoe Capital of the Philippines</p>
+                                        </div>
+                                    </div>
+                                </button>
+                                 <button class="map-point" style="top:49%;left:68%">
+                                    <div class="content">
+                                        <div class="centered-y">
+                                            <h2>Pasig City</h2>
+                                            <p>Oldest Town in the PHilippines</p>
+                                        </div>
+                                    </div>
+                                </button>
+                                  <button class="map-point" style="top:54%;left:64%">
+                                    <div class="content">
+                                        <div class="centered-y">
+                                            <h2>Pateros</h2>
+                                            <p>The only municipality in Metro Manila</p>
+                                        </div>
+                                    </div>
+                                </button>   <button class="map-point" style="top:59%;left:60%">
+                                    <div class="content">
+                                        <div class="centered-y">
+                                            <h2>Taguig City</h2>
+                                            <p>One of the highly urbanized cities in Metro Manila</p>
+                                        </div>
+                                    </div>
+                                </button>
+                                  <button class="map-point" style="top:47.5%;left:54%">
+                                    <div class="content">
+                                        <div class="centered-y">
+                                            <h2>Mandaluyong City</h2>
+                                            <p>Known as the Tiger city of the Philippines, because of its rapid growth in business</p>
+                                        </div>
+                                    </div>
+                                </button>
+                                  <button class="map-point" style="top:52.5%;left:51%">
+                                    <div class="content">
+                                        <div class="centered-y">
+                                            <h2>Makati City</h2>
+                                            <p>Financial Capital of the Philippines</p>
+                                        </div>
+                                    </div>
+                                </button>
+                                  <button class="map-point" style="top:54%;left:41%">
+                                    <div class="content">
+                                        <div class="centered-y">
+                                            <h2>Pasay City</h2>
+                                            <p>One of the oldest towns in Metro Manila, founded in the late 16th century during spanish rule.</p>
+                                        </div>
+                                    </div>
+                                </button>
+                                <button class="map-point" style="top:67%;left:49%">
+                                    <div class="content">
+                                        <div class="centered-y">
+                                            <h2>Parañaque City</h2>
+                                            <p>Known as the City of Entertainment and also one of the oldest town in the Philippines (1572) </p>
+                                        </div>
+                                    </div>
+                                </button>
+                                <button class="map-point" style="top:75%;left:43%">
+                                    <div class="content">
+                                        <div class="centered-y">
+                                            <h2>Las Piñas City</h2>
+                                            <p>Known as the Home of the Bamboo Organ</p>
+                                        </div>
+                                    </div>
+                                </button>
+                                <button class="map-point" style="top:82%;left:53.5%">
+                                    <div class="content">
+                                        <div class="centered-y">
+                                            <h2>Muntinlupa City</h2>
+                                            <p>Known as the Emerald City of the Philippines</p>
+                                        </div>
+                                    </div>
+                                </button>
+                            </div>
+
+                        </div>
+                        <div class="right" style="margin-left: 130px; justify-content: center; align-items: center; text-align: justify; width: 30%;">
+                            <p >DILG-NCR is one of the 17 regional offices of the Department of the Interior and Local
+                            Government serving the 17 Local Government Units (LGUs) of Metro Manila, the Philippines’
+                            seat of governance.
+                            <br><br>
+                            Established in 1988, DILG-NCR has a total of 17 field offices, one is situated in every LGU in
+                            Metro Manila. Its regional office is located in Sugar Regulatory Administration Compound in Diliman, Quezon City.
+                            <br><br>
+                            In fulfillment of its mandate of providing general supervision to local governments, 
+                            DILG-NCR continues to create venues to respond to the needs of its LGUs, from the City and Municipal level, 
+                            down to its 1,710 barangays.
+                            <br><br>
+                            As a regional office, DILG-NCR aims to strengthen the capabilities of every LGU in Metro Manila by providing technical assistance on programs, 
+                            projects and activities relating to effective local governance. Resonating the DILG brand – Matino, Mahusay at Maaasahan, 
+                            the region is committed in making LGUs in the country’s capital at par with their international counterparts.
+                            </p>
+                        </div>
+                      </div>
+    <!-- Book Start -->
+                      <div id="wrapper">
+    <div id="container">
+
+        <section class="open-book">
+            <header>
+                <h6>DILG NCR</h6>
+            </header>
+            <article>
+                <h2 class="chapter-title">History of DILG NCR</h2>
+                <p>
+                    The Department of the Interior and Local Government – National Capital Region (DILG–NCR) is part of the national Department of the Interior and Local Government (DILG), one of the oldest executive departments in the Philippines. 
+                </p>
+                <p>
+                    A revolutionary government was formed with General Emilio Aguinaldo as President and Andres Bonifacio as Director of the Interior, although Bonifacio did not assume the post. Aguinaldo later appointed General Pascual Álvarez as Secretary of the Interior.
+                </p>
+                <p>
+                    Department was later formalized under the Biak-na-Bato Constitution of <mark class="blue">November 1, 1897</mark>, which defined its powers and responsibilities including statistics, roads and bridges, agriculture, public order, and posts.
+                </p>
+                <p>
+                    Over the years, the Department underwent various reorganizations: it was reestablished under Act No. 222 in 1901 during the American period; abolished in 1950 and replaced by the Civil Affairs Office under the Office of the President; and restored in 1972 as the Department of Local Government and Community Development (DLGCD) through Presidential Decree No. 1. It was later renamed the Ministry of Local Government (MLG) in 1978, and then the Department of Local Government (DLG) in 1987.
+                </p>
+                <p>
+                    <mark class ="orange">December 13, 1990</mark>, Republic Act No. 6975 transformed the DLG into the modern Department of the Interior and Local Government (DILG), placing the Philippine National Police (PNP), Bureau of Fire Protection (BFP), Bureau of Jail Management and Penology (BJMP), and Philippine Public Safety College (PPSC) under its supervision.
+                </p>
+                <p>
+                    To ensure the effective implementation of its mandate across the country, the DILG established regional offices.
+                </p>
+                <p>
+                    The Department of the Interior and Local Government – National Capital Region (DILG–NCR) serves as the Department’s regional arm within Metro Manila.
+                </p>
+                <p>
+                    It oversees coordination, supervision, and capacity development for the 17 local government units of the National Capital Region.
+                </p>
+                <p>
+                    DILG–NCR works closely with local chief executives and other stakeholders to promote peace and order, ensure public safety, and strengthen local autonomy and governance in the nation’s capital region.
+                </p>
+                <p>
+                    Today, DILG–NCR continues to uphold the Department’s mission of empowering local government units, fostering transparent and accountable governance, and ensuring that the communities of Metro Manila remain safe, orderly, and responsive to the needs of their citizens.
+                </p>
+                 <dl>
+                    <dt><strong>D&bull;I&bull;L&bull;G</strong></dt>
+                    <dd>
+                        <em>noun</em><br>
+                        Department of the Interior and Local Government
+                    </dd>
+                </dl>
+                
+            </article>
+            <footer>
+                <ol id="page-numbers">
+                    <li>1</li>
+                    <li>2</li>
+                </ol>
+            </footer>
+        </section>
+
+    </div>
+</div>
+                </div>
+                <div id="tab-2" class="tab-pane fade" style=" background: rgba(255, 253, 253, 0.9); color:black;">
+                    <section section class="about-section">
+                      <div class="about-image">
+                        <img src="img/NCRsync.jpg" alt="About Us Image">
+                      </div>
+                      <div class="about-content">
+                        <h2>About NCR Sync</h2>
+                        <p style="text-align: justify;">
+                         <strong style="color: #000000;">NCR Sync</strong>, short for National Capital Region Synchronization, is an online platform developed by the Department of the Interior and Local Government - National Capital Region (DILG-NCR). Inspired by the concept of “synchronization,” it aims to unify and streamline report submissions and data management from all local government units (LGUs) across Metro Manila.<br><br>
+
+The platform serves as a centralized, paperless system where LGUs can securely submit, track, and manage their reports online. It enables DILG-NCR staff to efficiently review, organize, and consolidate submissions in one place—ensuring reports are accurate, complete, and readily accessible.<br> <br>
+
+By automating manual processes and simplifying data consolidation, NCR Syncro promotes greater efficiency, transparency, and coordination between DILG-NCR and LGUs. Through this initiative, DILG-NCR continues to advance digital governance and strengthen collaboration toward a more synchronized and responsive National Capital Region.
+
+
+                        </p>
+                      </div>
+                    </section>
+                   
+                </div>
+                <div id="tab-3" class="tab-pane fade" style=" color: rgb(0, 0, 0);">
+                    <img src="img/dilg.png" class="col-md-6 float-md-end mb-3 ms-md-0" alt="...">
+                        <p style="margin-left: 59px; margin-top: 50px;text-align: start;">
+                           - Assist the President in the exercise of general supervision over local governments;
+                            <br><br>
+                           - Advise the President in the promulgation of policies, rules, regulations and other issuances on the general supervision over local governments and on public order and safety;
+                       <br><br>
+                           - Establish and prescribe rules, regulations and other issuances implementing laws on public order and safety, the general supervision over local governments and the promotion of local autonomy and community empowerment and monitor compliance thereof;
+                       <br><br>
+                           - Provide assistance towards legislation regarding local governments, law enforcement and public safety;
+                      <br><br>
+                           - Establish and prescribe plans, policies, programs and projects to promote peace and order, ensure public safety and further strengthen the administrative, technical and fiscal capabilities of local government offices and personnel;
+                     <br><br>
+                           - Formulate plans, policies and programs which will meet local emergencies arising from natural and man-made disasters;
+                        <br><br>
+                           - Establish a system of coordination and cooperation among the citizenry, local executives and the
+                        <br><br>
+                           - Department, to ensure effective and efficient delivery of basic services to the public;
+                       <br><br>
+                           - Organize, train and equip primarily for the performance of police functions, a police force that is national in scope and civilian in character.”A highly trusted Department <br> and Partner in nurturing local governments and sustaining peaceful, safe, progressive, resilient, and inclusive communities towards a comfortable and secure life for Filipinos by 2040″”
+                        </p>
+                </div>
+                <div id="tab-4" class="tab-pane fade">
+                  <img src="img/misvis.png" alt="Mission & Vision" class="responsive-img">
+
+                </div>
+                <div id="tab-5" class="tab-pane fade">
+                    <div class="chart-wrap">
+                        <h1>Key Officials</h1>
+
+                        <!-- Top Level: Manager and Assistant Manager -->
+                        <div class="top-level">
+                        <div class="node">
+                            <div class="avatar">
+                            <img src="https://ncr.dilg.gov.ph/wp-content/uploads/2025/02/Untitled-design-16.png" alt="Regional Director" />
+                            </div>
+                            <div class="title">MARIA LOURDES L. AGUSTIN, CESO III</div>
+                            <div class="role">Regional Director</div>
+                        </div>
+
+                        <div class="node">
+                            <div class="avatar">
+                            <img src="https://ncr.dilg.gov.ph/wp-content/uploads/2025/02/Untitled-2048-x-2048-px-3.png" alt="Assistant Regional Director" />
+                            </div>
+                            <div class="title">ATTY. ANA LYN R. BALTAZAR-CORTEZ, CESO IV</div>
+                            <div class="role">Assistant Regional Director</div>
+                        </div>
+                        </div>
+
+                        <!-- Thin line divider with title -->
+                        <div class="divider"><span>REGIONAL OFFICE</span></div>
+
+                        <!-- Middle Level: 3 Supervisors -->
+                    <div class="grid">
+                        <div class="node">
+                            <div class="avatar">
+                            <img src="https://ncr.dilg.gov.ph/wp-content/uploads/2025/02/Untitled-design-15.png" alt="ADC Luigi" />
+                            </div>
+                            <div class="title">LUIGI D.C. PILARTA</div>
+                            <div class="role">Acting Division Chief, Local Government Capability Development Division (LGCDD)</div>
+                        </div>
+
+                        <div class="node">
+                            <div class="avatar">
+                            <img src="https://ncr.dilg.gov.ph/wp-content/uploads/2025/02/Untitled-design-13.png" alt="ADC Edgar" />
+                            </div>
+                            <div class="title">EDGAR A. PACAÑO JR.</div>
+                            <div class="role">Acting Division Chief, Finance and Administrative Division (FAD)</div>
+                        </div>
+
+                        <div class="node">
+                            <div class="avatar">
+                            <img src="https://ncr.dilg.gov.ph/wp-content/uploads/2025/09/Untitled-design-24.png" alt="ADC Marda" />
+                            </div>
+                            <div class="title">MARDA ALINA DUMAOANG-ACOBA</div>
+                            <div class="role">Acting Division Chief, Local Government Monitoring and Evaluation Division (LGMED)</div>
+                        </div>
+                    </div>
+
+                        <!-- Lower Level: 2 Supervisors centered under the 3 above -->
+                        <div class="grid-lower">
+                        <div class="node">
+                            <div class="avatar">
+                            <img src="https://ncr.dilg.gov.ph/wp-content/uploads/2025/01/472927703_453488937824320_2694305371682637480_n.jpg" alt="COS Mary" />
+                            </div>
+                            <div class="title">MARY ROSE BERNADETTE MABATO</div>
+                            <div class="role">Chief of Staff, Office of the Regional Director (ORD)</div>
+                        </div>
+
+                        <div class="node">
+                            <div class="avatar">
+                            <img src="https://ncr.dilg.gov.ph/wp-content/uploads/2023/06/Atty-Jay-Salamero.png" alt="CLU Jeremiah" />
+                            </div>
+                            <div class="title">ATTY. JEREMIAH T. SALAMERO</div>
+                            <div class="role">Chief, Legal Unit</div>
+                        </div>
+                        </div>
+                                
+                            <!-- Thin line divider with title -->
+                        <div class="divider"><span>FIELD OFFICE</span></div>
+                             <!-- Field Offices -->
+                    <div class="grid">
+                        <div class="node">
+                            <div class="avatar">
+                            <img src="https://ncr.dilg.gov.ph/wp-content/uploads/2023/06/9.-Navotas_CD-Jenifer-G.-Galorport-CESE.png" alt="CD Caloocan" />
+                            </div>
+                            <div class="title">JENIFER G. GALORPORT, CESO V</div>
+                            <div class="role">City Director, Caloocan City</div>
+                        </div>
+
+                        <div class="node">
+                            <div class="avatar">
+                            <img src="https://ncr.dilg.gov.ph/wp-content/uploads/2025/02/1-1-1024x1024.png" alt="CD Las Piñas " />
+                            </div>
+                            <div class="title">PATRICK JOHN D. MEGIA, CESO V</div>
+                            <div class="role">City Director, Las Piñas City</div>
+                        </div>
+
+                        <div class="node">
+                            <div class="avatar">
+                            <img src="https://ncr.dilg.gov.ph/wp-content/uploads/2025/08/Untitled-design-3-1024x1024.png" alt="CD Mandaluyong" />
+                            </div>
+                            <div class="title">KATHLEEN SIBAL-TUNGCUL</div>
+                            <div class="role">OIC City Director, Mandaluyong City</div>
+                        </div>
+                    </div>
+
+                    <!--2nd row-->
+
+                     <div class="grid">
+                        <div class="node">
+                            <div class="avatar">
+                            <img src="https://ncr.dilg.gov.ph/wp-content/uploads/2025/01/JESS-MARIE-A.-ACOBA-CESE_.png" alt="CD Malabon" />
+                            </div>
+                            <div class="title">JESS MARIE A. ACOBA, CESE</div>
+                            <div class="role">City Director, Malabon City</div>
+                        </div>
+
+                        <div class="node">
+                            <div class="avatar">
+                            <img src="https://ncr.dilg.gov.ph/wp-content/uploads/2023/06/11.-Pasay_CD-Marco-Augusto-G.-Cabuenos-Jr_.png" alt="CD Manila" />
+                            </div>
+                            <div class="title">MARCO AUGUSTO G.CABUEÑOS JR.</div>
+                            <div class="role">City Director, City of Manila</div>
+                        </div>
+
+                        <div class="node">
+                            <div class="avatar">
+                            <img src="https://ncr.dilg.gov.ph/wp-content/uploads/2023/06/17.-Valenzuela_CD-Mary-Jane-SE-Nacario-CESO-V-v2.png" alt="CD Makati" />
+                            </div>
+                            <div class="title">MARY JANE SE NACARIO, CESO V</div>
+                            <div class="role">City Director, Makati City</div>
+                        </div>
+                    </div>
+
+                    <!--3rd row-->
+                     <div class="grid">
+                        <div class="node">
+                            <div class="avatar">
+                            <img src="https://ncr.dilg.gov.ph/wp-content/uploads/2023/06/LGMED_DC-Raymond-Gerard-E.-De-Asis.png" alt="CD Marikina" />
+                            </div>
+                            <div class="title">RAYMOND GERARD E. DE ASIS, CESE</div>
+                            <div class="role">OIC City Director, Marikina City</div>
+                        </div>
+
+                        <div class="node">
+                            <div class="avatar">
+                            <img src="https://ncr.dilg.gov.ph/wp-content/uploads/2023/06/2.-Las-Pinas_CD-Mary-Anne-B.-Planas-CESO-V-v2.png" alt="CD Muntinlupa" />
+                            </div>
+                            <div class="title">MARY ANN B. PLANAS, CESO V</div>
+                            <div class="role">City Director, Muntinlupa City</div>
+                        </div>
+
+                        <div class="node">
+                            <div class="avatar">
+                            <img src="https://ncr.dilg.gov.ph/wp-content/uploads/2025/02/Untitled-design-14-1024x1024.png" alt="CD Navotas" />
+                            </div>
+                            <div class="title">ANA JURY H. CASTILLO, CESE</div>
+                            <div class="role">OIC City Director, Navotas City</div>
+                        </div>
+                    </div>
+
+                    <!--4th row-->
+                     <div class="grid">
+                        <div class="node">
+                            <div class="avatar">
+                            <img src="https://ncr.dilg.gov.ph/wp-content/uploads/2023/06/3.-Makati_CD-Atty.-Cherry-P.-Canda-Melodias-CESO-V-v2.png" alt="CD Pasay" />
+                            </div>
+                            <div class="title">ATTY. CHERRY CANDA-MELIODAS, CESO V</div>
+                            <div class="role">City Director, Pasay City</div>
+                        </div>
+
+                        <div class="node">
+                            <div class="avatar">
+                            <img src="https://ncr.dilg.gov.ph/wp-content/uploads/2023/06/6.-Manila_CD-John-A.-Visca-CESO-V.png" alt="CD Parañaque" />
+                            </div>
+                            <div class="title">JOHN A. VISCA, CESO V</div>
+                            <div class="role">City Director, Parañaque City</div>
+                        </div>
+
+                        <div class="node">
+                            <div class="avatar">
+                            <img src="https://ncr.dilg.gov.ph/wp-content/uploads/2025/03/Untitled-design-19-1-1024x1024.png" alt="CD Pasig " />
+                            </div>
+                            <div class="title">VISITACION C. MARTINEZ, CESO V</div>
+                            <div class="role">City Director, Pasig City</div>
+                        </div>
+                    </div>
+
+                    <!--5th row-->
+                     <div class="grid">
+                        <div class="node">
+                            <div class="avatar">
+                            <img src="https://ncr.dilg.gov.ph/wp-content/uploads/2024/08/Charlotte-Publico.png" alt="MLGOO Muntinlupa" />
+                            </div>
+                            <div class="title">CHARLOTTE G. PUBLICO</div>
+                            <div class="role">MLGOO, Mun. of Pateros</div>
+                        </div>
+
+                        <div class="node">
+                            <div class="avatar">
+                            <img src="https://ncr.dilg.gov.ph/wp-content/uploads/2025/02/Untitled-2048-x-2048-px-7-1024x1024.png" alt="CD Quezon" />
+                            </div>
+                            <div class="title">EMMANUEL D. BORROMEO, CESO V</div>
+                            <div class="role">City Director, Quezon City</div>
+                        </div>
+
+                        <div class="node">
+                            <div class="avatar">
+                            <img src="https://ncr.dilg.gov.ph/wp-content/uploads/2025/02/Untitled-design-10.png" alt="CD San Juan" />
+                            </div>
+                            <div class="title">ADRIAN J. LOPEZ, CESE</div>
+                            <div class="role">City Director, San Juan City</div>
+                        </div>
+                    </div>
+
+                    <!--6th row-->
+                     <div class="grid-lower">
+                        <div class="node">
+                            <div class="avatar">
+                            <img src="https://ncr.dilg.gov.ph/wp-content/uploads/2024/01/CD-Alona-R.-Raymundo.png" alt="CD Taguig" />
+                            </div>
+                            <div class="title">ALONA R. RAYMUNDO, CESO V</div>
+                            <div class="role">City Director, Taguig City</div>
+                        </div>
+
+                        <div class="node">
+                            <div class="avatar">
+                            <img src="https://ncr.dilg.gov.ph/wp-content/uploads/2025/03/Untitled-design-18-1024x1024.png" alt="CD Valenzuela" />
+                            </div>
+                            <div class="title">SUDI G. VALENCIA, CESO V</div>
+                            <div class="role">City Director, Valenzuela City</div>
+                        </div>
+                        </div>
+
+                    </div>
+                </div>
+                <div id="tab-6" class="tab-pane fade">
+                  <img src="img/Organizational Chart2.png" alt="Mission Vision">
+                </div>
+                <div id="tab-7" class="tab-pane fade">
+                    <img src="https://ncr.dilg.gov.ph/wp-content/uploads/2023/05/Quality-Policy-Official.jpg" alt="Quality Policy">             
+                </div>
+                
+                <div id="tab-8" class="tab-pane fade">
+                   <div class="services-box">
+    <div class="service">
+      <div class="flip-box">
+        <div class="flip-box-inner">
+          <div class="flip-box-front">
+            <img src="https://hris.lga.gov.ph/assets/img/logo-lga.png">
+            <h5>The Local Government Academy (LGA)</h5>
+          </div>
+          <div class="flip-box-back">
+            <p>The Local Government Academy (LGA) is the country’s leading provider of capacity building services to local government units (LGUs) and to the DILG personnel. With our main office and training center located in the heart of Pasig City and at the University of the Philippines in Los Banos, Laguna respectively, we cater to the needs of all LGUs nationwide- from program designing to training implementation, and other forms of technical assistance.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="service">
+      <div class="flip-box">
+        <div class="flip-box-inner">
+          <div class="flip-box-front">
+            <img src="https://images.seeklogo.com/logo-png/33/1/pnp-philippine-national-police-logo-png_seeklogo-338566.png">
+            <h5>The Philippine National Police (PNP)</h5>
+          </div>
+          <div class="flip-box-back">
+            <p>The Philippine National Police (PNP) has put in place all necessary safeguards to eliminate every possible situation or opportunity for corruption in the police service. <br> <br>
+We acknowledge that law enforcers are vulnerable to some opportunities for corruption, but the PNP leadership has continued to strive to block these opportunities for corruption to take place.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="service">
+      <div class="flip-box">
+        <div class="flip-box-inner">
+          <div class="flip-box-front">
+            <img src="https://bfp.gov.ph/wp-content/uploads/2023/04/BFP-OFFICIAL-LOGO-768x767.png">
+            <h5>Bureau of Fire Protection</h5>
+          </div>
+          <div class="flip-box-back">
+            <p>The enactment of Republic Act 6975, otherwise known as the Department of Interior and Local Government Act of 1990 which took effect on January 1, 1991 paved the way for the establishment of the Philippine National Police (PNP), Bureau of Fire Protection (BFP) and Bureau of Jail Management and Penology (BJMP) as separate entities. Specifically, the Fire Bureau s charter was created under Chapter IV (Section 53 to 59) and carried-out through the provisions of Rule VII (Sections 49 to 58) of the Implementing Rules and Regulations of the said law.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="service">
+      <div class="flip-box">
+        <div class="flip-box-inner">
+          <div class="flip-box-front">
+            <img src="https://r5.bjmp.gov.ph/wp-content/uploads/2022/01/bjmp_logo-768x768.png">
+            <h5>Bureau of Jail Management and Penology</h5>
+          </div>
+          <div class="flip-box-back">
+            <p>As one of the five pillars of the Criminal Justice System, the Bureau of Jail Management and Penology (BJMP) was created to address growing concern of jail management and penology problem. Primarily, its clients are detainees accused before a court who are temporarily confined in such jails while undergoing investigation, waiting final judgement and those who are serving sentence promulgated by the court 3 years and below. As provided for under R.A. No. 6975, the Jail Bureau is mandated to take operational and administrative control over all city, district and municipal jails.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="service">
+      <div class="flip-box">
+        <div class="flip-box-inner">
+          <div class="flip-box-front">
+            <img src="https://upload.wikimedia.org/wikipedia/en/thumb/5/5d/Philippine_Public_Safety_College.png/255px-Philippine_Public_Safety_College.png">
+            <h5>Philippine Public Safety College</h5>
+          </div>
+          <div class="flip-box-back">
+            <p>The PPSC is one of the bureaus under the DILG. It has a Board of Trustees (BOT) which exercises policy making functions in accordance with general policies, plans and programs on education as may be formulated by higher authorities. The BOT is comprised of the DILG Secretary as chairperson, the head of the PNP, BFP and BJMP as members, and the PPSC President as ex-officio member. The creation of the PPSC is particularly significant as it symbolizes the new level of cooperation of the five component agencies in the transformation of the country’s public safety services.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="service">
+      <div class="flip-box">
+        <div class="flip-box-inner">
+          <div class="flip-box-front">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/National_Police_Commission_%28NAPOLCOM%29.svg/900px-National_Police_Commission_%28NAPOLCOM%29.svg.png?20180407163001">
+            <h5>National Police Commission</h5>
+          </div>
+          <div class="flip-box-back">
+            <p>The promulgation of Republic Act 6975, otherwise known as the Department of the Interior and Local Government (DILG) Act of 1990, operationalized and initiated the call for a tangible reform in the country’s public safety services particularly for the uniformed bureaus under DILG.
+
+The same Act factually complied with the constitutional mandate for a unified single national police force, which is civilian in character under the administration of the National Police Commission (NAPOLCOM). Likewise, the same law upgraded the fire and jail services as new and separate bureaus under the DILG stewardship.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+        </div>      
+   
+
+
+
+
+
+
+        <!-- Back to Top -->
+        <a href="#" class="btn btn-primary border-3 border-primary rounded-circle back-to-top"><i class="fa fa-arrow-up"></i></a>   
+
+        
+    <!-- JavaScript Libraries -->
+     
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.4/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/easing/easing.min.js"></script>
+    <script src="lib/waypoints/waypoints.min.js"></script>
+    <script src="lib/lightbox/js/lightbox.min.js"></script>
+    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+  <script src="https://use.fontawesome.com/6c5fb23c6b.js"></script>
+
+    
+
+    <!-- Template Javascript -->
+    <script src="js/main.js"></script>
+    <script>
+    document.addEventListener('contextmenu', function(e) {
+        e.preventDefault();
+    });
+    
+    document.addEventListener('keydown', function(e) {
+        if (e.keyCode == 123 || (e.ctrlKey && e.shiftKey && e.keyCode == 73)) { // F12 or Ctrl+Shift+I
+            e.preventDefault();
+            return false;
+        }
+    });
+    </script>
+    <script>
+const track = document.querySelector('.news-track');
+const slides = document.querySelectorAll('.news-card');
+const nextBtn = document.querySelector('.next');
+const prevBtn = document.querySelector('.prev');
+
+let index = 0;
+const total = slides.length;
+
+// Move slides
+function showSlide(i) {
+  track.style.transform = `translateX(-${i * 100}%)`;
+}
+
+// Buttons
+nextBtn.addEventListener('click', () => {
+  index = (index + 1) % total;
+  showSlide(index);
+});
+
+prevBtn.addEventListener('click', () => {
+  index = (index - 1 + total) % total;
+  showSlide(index);
+});
+
+// Auto-slide every 7 seconds
+setInterval(() => {
+  index = (index + 1) % total;
+  showSlide(index);
+}, 7000);
+</script>
+
+
+<script>
+document.querySelectorAll('.nav-item a').forEach(link => {
+  link.addEventListener('shown.bs.tab', function (event) {
+    const targetId = event.target.getAttribute('href'); // e.g. #tab-3
+    const targetSection = document.querySelector(targetId);
+    if (targetSection) {
+      targetSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  });
+});
+</script>
+
+
+    </body>
+
+</html>
+<<<<<<< HEAD
+<!-- trigger deployment -->
+<!-- retrigger with correct secrets -->
+=======
+
+
+<!-- trigger deployment -->
+<!-- trigger deployment -->
+<!-- retrigger -->
+<!-- trigger deployment -->
+>>>>>>> 6089efeba21ab6629c149ff1607bda0b0671fd01
+<!-- trigger deployment -->
+<!-- trigger deployment -->
